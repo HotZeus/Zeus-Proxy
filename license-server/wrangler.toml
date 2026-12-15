@@ -1,0 +1,17 @@
+name = "zeus-lisans"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+preview_urls = false
+
+# Codes and user names (D1 = SQLite; a write is visible to the next request at once).
+[[d1_databases]]
+binding = "DB"
+database_name = "zeus-lisans"
+database_id = "8a69481f-17b9-4f1d-a629-793d76a5fabb"
+
+# The admin page is a plain HTML file bundled as text.
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true

@@ -1,0 +1,24 @@
+reference/
+**/bin/
+**/obj/
+build/
+dist/
+artifacts/
+.vs/
+*.user
+*.pfx
+*.log
+*.lnk
+node_modules/
+.wrangler/
+.dev.vars
+license.json
+# Native ENet library: kept so the project builds without CMake on a new PC.
+!build/
+build/*
+!build/native/
+build/native/*
+!build/native/Release/
+build/native/Release/*
+!build/native/Release/zeus_native.dll
+third_party/enet/.git-upstream/

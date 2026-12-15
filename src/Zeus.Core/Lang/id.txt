@@ -1,0 +1,339 @@
+1|Proxy sudah berjalan.
+2|Alamat IPv4 server tidak ditemukan.
+3|Server tujuan mengarah ke port proxy lokal.
+4|Menunggu klien
+5|Respons penemuan server menyebabkan loop koneksi lokal.
+6|Menghubungkan ke server
+7|Antrean koneksi penuh; klien harus terhubung kembali.
+8|Server jarak jauh menutup koneksi.
+9|Pengalihan server menyebabkan loop koneksi.
+10|`2Akses diterima secara otomatis. `o
+11|`4Server penuh. `oZeus mencoba lagi `w({0}/{1})`o...
+12|`4Server masih penuh. `oPercobaan koneksi dihentikan; silakan masuk kembali nanti.
+13|Dijatuhkan: {0} {1}
+14|`2Koneksi proxy berhasil dibuat! `wZeus Proxy v{0} `oaktif dan berjalan.
+15|`oKetik `w/proxy`o untuk perintah dan informasi, atau `w/options `ountuk pengaturan fitur.
+16|Waktu perpindahan server habis; koneksi lokal disiapkan kembali.
+17|Server tidak dapat dijangkau dalam 10 detik. Periksa alamat, port dan mode ENet.
+18|`9Penggunaan: `w{0}{1} `o- {2}
+19|`9Contoh:
+20|`wMode /me: `2AKTIF `o- Pesan Anda dikirim melalui /me. Ketik `w/me `olagi untuk menonaktifkan.
+21|`wMode /me: `4NONAKTIF
+22|Rolet: {0} mendapatkan {1}
+23|Menampilkan informasi proxy dan daftar perintah
+24|Menampilkan berita dan pembaruan Zeus Proxy
+25|Membuka panel pengaturan fitur
+26|Mengaktifkan atau menonaktifkan mode Reme
+27|Mengaktifkan atau menonaktifkan mode QQ
+28|Mengaktifkan atau menonaktifkan indikator Ping
+29|Mengaktifkan atau menonaktifkan Anti Gravity
+30|Mengaktifkan atau menonaktifkan teleportasi ke petak yang dipilih dengan Shift + Klik Kiri. /pathfinding map membuka peta, /pathfinding X Y memilih petak tujuan.
+31|(Berisiko terkena Ban)
+32|Menjatuhkan semua World Lock, Diamond Lock dan Blue Gem Lock dalam inventaris
+33|Menjatuhkan World Lock sesuai jumlah yang ditentukan; menukar Diamond Lock jika diperlukan
+34|Menjatuhkan nilai dalam Diamond Lock: setiap 100 DL dijatuhkan sebagai Blue Gem Lock (/dd 250 = 2 BGL + 50 DL); menukar BGL jika DL tidak mencukupi
+35|Mengaktifkan atau menonaktifkan Akses Otomatis: tawaran akses lock diterima secara otomatis
+36|Mewarnai pintu: pintu yang dapat dilewati berwarna hijau, pintu yang tidak dapat dilewati berwarna merah
+37|Membuka panel Wrench: memilih tindakan (Pull, Kick, Ban) saat pemain diklik kiri atau kanan
+38|Menyimpan pengaturan saat ini secara permanen
+39|Menampilkan saldo World Lock, Diamond Lock dan Blue Gem Lock saat ini beserta totalnya
+40|Panel pencari item: menampilkan vend yang menjual item dari harga termurah hingga termahal, memasuki dunia yang dipilih saat diklik (opsional teleportasi ke vend)
+41|Menampilkan daftar pemain di dunia beserta netID
+42|Melakukan Pull, Kick atau Ban terhadap pemain di dunia menggunakan sebagian namanya
+43|Menampilkan daftar item di tanah beserta jumlahnya
+44|Menetapkan perintah ke tombol keyboard atau mouse (cth. Ctrl+Q = /topla, Mouse4 = /win1)
+45|Mengaktifkan atau menonaktifkan Fast Drop: menjatuhkan seluruh tumpukan item tanpa membuka jendela jumlah
+46|Panel Host: posisi dua pemain (/pos1, /pos2), taruhan di tanah, taruhan terkumpul dan pembayaran
+47|Menyimpan petak Anda saat ini sebagai posisi pemain pertama atau kedua
+48|Mendatangi posisi kedua pemain, mengumpulkan taruhan dan kembali ke posisi awal
+49|Mendatangi posisi pemenang dan menjatuhkan pembayaran setelah memotong pajak dari taruhan terkumpul
+50|Mengatur pajak Host (standar 10%; juga dapat diubah melalui panel Host)
+51|Panel riwayat: riwayat drop/collect semua pemain (/droplog) dan spin terakhir (/spinlog)
+52|Informasi dunia: ukuran, lock, pemilik lock dan status akses
+53|Menghitung pembayaran kasino (pajak standar 10%; /game 2dl, /game 1bgl 5)
+54|Kalkulator (/calc 37*95)
+55|Memasuki dunia yang ditentukan
+56|Kembali ke dunia sebelumnya
+57|Keluar dan masuk kembali ke dunia saat ini
+58|Keluar dari dunia saat ini dan kembali ke layar pemilihan dunia
+59|Status koneksi, posisi karakter dan dunia favorit
+60|Mode
+61|Menampilkan nilai Reme pada hasil rolet.
+62|Menampilkan nilai QQ pada hasil rolet.
+63|Indikator
+64|Menampilkan latensi di samping nama pengguna Anda.
+65|Mengurangi efek gravitasi.
+66|Pintu
+67|Tampilan
+68|Pintu yang dapat dilewati berwarna hijau, pintu yang tidak dapat dilewati berwarna merah.
+69|Teleportasi ke petak yang dipilih dengan Shift + Klik Kiri.
+70|Menerapkan tindakan yang dipilih saat pemain diklik. Ketik /wrench untuk pengaturan.
+71|Otomatis
+72|Akses
+73|Menerima akses secara otomatis saat Anda diberi akses ke lock.
+74|Terakhir
+75|Angka
+76|Menampilkan angka rolet terakhir pemain di sebelah kanan namanya.
+77|Menjatuhkan seluruh tumpukan item tanpa membuka jendela jumlah.
+78|(Gunakan dengan hati-hati)
+79|Mode Wrench
+80|Aktif
+81|Nonaktif
+82|Klik Kiri
+83|Klik Kanan
+84|Pembaruan
+85|Perintah
+86|Semua perintah dan keterangannya
+87|Pengaturan fitur
+88|Pengaturan Wrench
+89|Menyimpan pengaturan secara permanen
+90|`wSaldo: `oTidak ada lock.
+91|`wSaldo: {0} `o- Total: `9{1} WL{2}
+92|`oSaldo belum diketahui. Coba lagi setelah masuk ke game.
+93|Pathfinding Otomatis
+94|untuk teleportasi ke depan vend
+95|Terbaru
+96|diperbarui paling atas
+97|Harga:
+98|menaik (termurah di atas)
+99|menurun (termahal di atas)
+100|`4Data item tidak dapat dibaca. `oFile items.dat Growtopia tidak ditemukan.
+101|`4Jaringan vend tidak tersedia. `oPastikan Anda sudah masuk ke Zeus.
+102|`4Jaringan vend tidak dapat dijangkau. `oPeriksa koneksi internet Anda dan coba lagi.
+103|`oAnda sudah berada di dunia `w{0}`o. Vend: `w{1}, {2}
+104|`4Vend tidak dapat dijangkau. `oTidak ada jalur terbuka menuju area sekitar vend.
+105|`oMasuk ke dunia untuk melihat daftar pemain.
+106|`w{0} `o(Anda) `7netID {1}
+107|`w{0} `7netID {1}
+108|{0} - {1} pemain
+109|Tidak ada pemain lain di dunia.
+110|`4Beberapa pemain cocok: `w{0}`o. Ketik nama pemain dengan lebih lengkap.
+111|`oMasuk ke dunia untuk melihat item di tanah.
+112|{0} - Item di Tanah
+113|Tidak ada item di tanah dalam dunia ini.
+114|{0} jenis, total {1} item
+115|- lock di tanah: {0}
+116|`oPenambahan pintasan baru dibatalkan.
+117|`4Pos {0} belum ditetapkan di dunia ini. `oBerdiri di posisi pemain dan ketik `w/pos{1}`o.
+118|`4Posisi tidak diketahui. `oMasuk ke dunia, bergerak dan coba lagi.
+119|`wPos {0} disimpan: `9{1}, {2}
+120|`7belum ditetapkan
+121|`w{0}, {1} `o- di tanah:
+122|`7tidak ada taruhan
+123|Tetapkan Pos 1 di sini
+124|Tetapkan Pos 2 di sini
+125|Kumpulkan taruhan
+126|Pemenang: Pos 1
+127|Pemenang: Pos 2
+128|Reset taruhan terkumpul
+129|`4Posisi tidak diketahui.
+130|`wHost: `oTaruhan dikumpulkan. Total terkumpul: `9{0}
+131|`4Tidak ada taruhan terkumpul. `oKumpulkan taruhan terlebih dahulu dengan `w/topla`o.
+132|Host: Pos {0} menang, pembayaran {1} (pajak {2}%).
+133|`4Pembayaran gagal. `oBlue Gem Lock atau Diamond Lock tidak mencukupi.
+134|`4Saldo tidak mencukupi.
+135|`4Pembayaran gagal. `oPenukaran lock akan membuat jumlah World Lock melebihi 200; jatuhkan sebagian terlebih dahulu.
+136|`oTidak ada jumlah yang perlu dibayarkan.
+137|`2Dijatuhkan:
+138|`o({0} Diamond Lock ditukar).
+139|Riwayat Drop / Collect
+140|Belum ada riwayat drop atau collect.
+141|Game tidak memberi tahu siapa yang menjatuhkan item; riwayat bertanda "perkiraan" menampilkan pemain terdekat dari lokasi jatuhnya item.
+142|Spin Terakhir
+143|Belum ada riwayat spin.
+144|item {0}
+145|Pemain tidak dikenal
+146|`oMasuk ke dunia untuk melihat informasi dunia.
+147|`w{0} `o- Pemilik: `w{1}`o - Akses Anda: {2}
+148|`oDunia tanpa lock
+149|`wDunia: `9{0} `o({1}x{2}) `o- Pemain: `w{3} `o- Lock: {4}
+150|<taruhan> [pajak %]
+151|Pembayaran kasino: pajak dipotong dari total kedua taruhan (standar 10%).
+152|Pajak 5%
+153|`wTaruhan: `9{0} `o- Total: `w{1} `o- Pajak ({2}%): `4{3} `o- Untuk pemenang: `2{4}
+154|`2{0} Diamond Lock ditukar menjadi {1} Blue Gem Lock.
+155|`wMode Wrench: `2AKTIF `o- Klik kiri: `w{0}`o, klik kanan: `w{1}`o. Ketik `w/wrench`o untuk pengaturan.
+156|`wMode Wrench: `4NONAKTIF `o- Mengeklik pemain akan membuka jendela profil.
+157|Reme: {0} - QQ: {1} - Ping: {2} - Anti Gravity: {3} - Pathfinding: {4} - Tampilan Pintu: {5} - Wrench: {6} - Akses Otomatis: {7} - Fast Drop: {8}
+158|`wAnti Gravity sudah {0}`o.
+159|`wAnti Gravity: `2AKTIF `o- Gravitasi dikurangi; diaktifkan secara otomatis di setiap dunia.
+160|Akan diterapkan saat Anda memasuki dunia.
+161|`wAnti Gravity: `4NONAKTIF `o- Gravitasi kembali normal.
+162|`wPathfinding sudah {0}`o.
+163|`wPathfinding: `2AKTIF `o- Teleportasi ke petak yang dipilih dengan `wShift + Klik Kiri`o. `4(Berisiko terkena Ban)
+164|`wPathfinding: `4NONAKTIF `o- Klik berfungsi normal.
+165|<jumlah>
+166|Menjatuhkan World Lock (1-200); menukar Diamond Lock jika diperlukan.
+167|Menjatuhkan Diamond Lock; setiap 100 DL dijatuhkan sebagai Blue Gem Lock.
+168|Dijatuhkan:
+169|`4Gagal menjatuhkan item. `oMasuk ke dunia terlebih dahulu.
+170|`oProses menjatuhkan item sebelumnya belum selesai.
+171|`oTidak ada lock untuk dijatuhkan.
+172|`2Dijatuhkan: {0}`o.
+173|`4Gagal menjatuhkan item. `oPenukaran lock akan membuat jumlah World Lock melebihi 200; jatuhkan sebagian terlebih dahulu.
+174|`4Gagal menjatuhkan item. `oPenukaran Blue Gem Lock akan membuat jumlah Diamond Lock melebihi 200; jatuhkan sebagian terlebih dahulu.
+175|`2Dijatuhkan: {0} `o({1}{2} Diamond Lock ditukar).
+176|`o({0} Blue Gem Lock ditukar).
+177|`wTampilan Pintu: `2AKTIF `o- Pintu diwarnai saat memasuki dunia.
+178|`wTampilan Pintu: `4NONAKTIF
+179|`wTampilan Pintu: `4NONAKTIF `o- Tampilan asli pintu dipulihkan.
+180|`wTampilan Pintu: `2AKTIF `o- Tidak ada pintu di dunia ini.
+181|`wTampilan Pintu: `2AKTIF `o- Menampilkan `2{0} pintu yang dapat dilewati `o(hijau), `4{1} pintu yang tidak dapat dilewati `o(merah).
+182|`wUID Akun: `^{0}
+183|`o- `wSaldo: {0}
+184|`o- `wSaldo: `oTidak ada lock
+185|petak tujuan tidak dapat ditentukan
+186|`4Pathfinding gagal: {0}.
+187|`2Pathfinding: {0} petak. {1}
+188|masuk ke dunia terlebih dahulu
+189|data item tidak dapat dibaca
+190|peta dunia tidak dapat dibaca
+191|tujuan tidak dapat dijangkau
+192|`2Pathfinding: 0 petak. {0}
+193|Ada {0} pemain lain di dunia.
+194|`4Relog gagal. `oMasuk ke dunia terlebih dahulu.
+195|`oRelog: keluar dan masuk kembali ke dunia `w{0}`o...
+196|`4Pengaturan gagal disimpan: `olokasi penyimpanan belum ditetapkan.
+197|`2Pengaturan Anda disimpan secara permanen. `oZeus akan menggunakan pengaturan ini setiap kali dijalankan: {0}
+198|`4Pengaturan gagal disimpan: `o
+199|`wPintasan baru: `oTekan tombol keyboard atau mouse yang ingin digunakan di jendela game (cth. `wCtrl+Q`o, `wMouse4`o). Tekan `wEsc`o untuk membatalkan.
+200|`wPintasan dihapus: `9{0}
+201|`4Maksimal 64 pintasan dapat ditambahkan.
+202|`2Pintasan disimpan: `9{0} `o-> `w{1}
+203|`wHost: `oTaruhan terkumpul telah direset.
+204|`2Pengaturan disimpan. `o
+205|`2Pengaturan diterapkan. `o
+206|`2AKTIF`o
+207|`4NONAKTIF`o
+208|`wKoneksi: `2{0} `o- Dunia: `w{1} `o- Pemain: `w{2} `o- Ping: `{3}{4} ms
+209|`wIndikator Ping: `2AKTIF `o- Latensi ditampilkan di sebelah kiri nama Anda (skala Growtopia): `2hijau `odi bawah 200 ms, `9kuning `o200-299 ms, `8oranye `o300-399 ms, `4merah `o400 ms ke atas.
+210|`wIndikator Ping: `4NONAKTIF `o- Tampilan asli nama Anda dipulihkan.
+211|`oPosisi belum diketahui. Posisi akan ditampilkan saat Anda memasuki dunia dan bergerak.
+212|`wPosisi karakter (petak): `o{0}
+213|`oDaftar dunia favorit Anda masih kosong. Tambahkan dunia melalui bagian `wPengaturan `opada panel desktop.
+214|`wDunia favorit ({0}): `o
+215|`4Tidak ada dunia sebelumnya. `oPerintah `w/back `odapat digunakan setelah berpindah dunia.
+216|Mengaktifkan/menonaktifkan teleportasi, membuka peta atau memilih petak tujuan.
+217|aktif/nonaktif
+218|pintu
+219|`wFast Drop: `2AKTIF `o- Seluruh tumpukan item dijatuhkan tanpa membuka jendela jumlah.
+220|`wFast Drop: `4NONAKTIF
+221|`wPajak Host: `9{0}%
+222|Persentase pajak Host yang dipotong dari pembayaran pemenang.
+223|dunia
+224|<ekspresi>
+225|Kalkulator: + - * / % dan tanda kurung.
+226|keluar
+227|`4Gagal keluar. `oAnda tidak berada di dunia.
+228|`oKeluar {0}...
+229|`4dialogtest.txt tidak ditemukan.
+230|`wAkses Otomatis: `2AKTIF `o- Akses diterima secara otomatis saat Anda diberi akses ke lock.
+231|`wAkses Otomatis: `4NONAKTIF `o- Tawaran akses diterima secara manual.
+232|`4Tidak ada koneksi server. `oMasuk ke game terlebih dahulu.
+233|`oServer tidak merespons /mods.
+234|`wMode Reme: `2AKTIF `o- Nilai Reme akan ditampilkan di samping hasil rolet (contoh: 23 -> Reme 5).
+235|`wMode Reme: `4NONAKTIF `o- Nilai Reme tidak akan ditampilkan pada hasil rolet.
+236|`wMode QQ: `2AKTIF `o- Nilai QQ akan ditampilkan di samping hasil rolet (contoh: 23 -> QQ 3).
+237|`wMode QQ: `4NONAKTIF `o- Nilai QQ tidak akan ditampilkan pada hasil rolet.
+238|<dunia>
+239|Memasuki dunia yang ditentukan.
+240|`4Perintah Zeus tidak dikenal. `oKetik `w/proxy `ountuk melihat semua perintah.
+241|`4Nama dunia tidak valid. `oNama dunia harus terdiri dari 1-24 huruf atau angka.
+242|`4Tidak ada koneksi server. `oMasuk ke game dan masuki dunia terlebih dahulu.
+243|`oPerpindahan dunia diminta: `w{0}`o. Menunggu respons server...
+244|`oMasuk ke dunia untuk membuka peta.
+245|`oPilih tujuan untuk sesi ini dengan `w/pathfinding X Y`o.
+246|Pemain masuk:
+247|Pemain keluar:
+248|Dikumpulkan: {0} {1}
+249|Kembali ke layar pemilihan dunia.
+250|Panel Host: posisi dua pemain, taruhan di tanah, /topla dan pembayaran dengan pajak melalui /win1 /win2.
+251|Riwayat drop/collect semua pemain dan spin terakhir (/droplog, /spinlog).
+252|Perintah dapat ditetapkan ke setiap tombol keyboard dan mouse.
+253|Daftar item di tanah dan penjatuhan item tanpa membuka jendela.
+254|Melakukan Pull, Kick dan Ban menggunakan sebagian nama pemain.
+255|Saldo saat ini: World Lock, Diamond Lock, Blue Gem Lock dan total.
+256|Pencarian item (dengan tingkat kelangkaan), daftar pemain dan informasi dunia.
+257|Perhitungan pembayaran kasino, kalkulator dan keluar dari dunia.
+258|Menerapkan Pull, Kick atau Ban secara langsung terhadap pemain dengan klik kiri dan kanan.
+259|Berita Zeus Proxy ditampilkan di panel ini setiap kali dijalankan.
+260|Konsol
+261|Aktivitas langsung: obrolan, hasil rolet, pemain yang masuk dan keluar.
+262|World Lock, Diamond Lock dan Blue Gem Lock dijatuhkan secara langsung.
+263|Pintu yang dapat dilewati berwarna hijau, pintu yang tidak dapat dilewati berwarna merah.
+264|Teleportasi ke petak yang dipilih dengan Shift + Klik Kiri.
+265|Klien lokal terhubung.
+266|Klien game terhubung ke proxy.
+267|Koneksi ke server jarak jauh berhasil dibuat.
+268|Terhubung ke server Growtopia.
+269|Koneksi server terputus; game mencoba terhubung kembali.
+270|Klien terputus.
+271|Klien game menutup koneksi.
+272|Koneksi proxy berhasil dibuat
+273|Berhasil masuk ke Growtopia. Selamat bermain!
+274|Peta dimuat:
+275|Dunia dimasuki:
+276|item
+277|Zeus Proxy adalah perangkat lunak bantu yang berjalan di antara klien game dan server. Menampilkan hasil rolet secara langsung, menyediakan zoom out kamera tanpa batas dan menawarkan perintah yang tercantum di bawah.
+278|Panel
+279|Fitur
+280|Informasi dan Alat
+281|Dunia
+282|Panel Pengaturan
+283|Berita
+284|Tutup
+285|Pengaturan Zeus
+286|Pengaturan Wrench
+287|Terima kasih telah menggunakan Zeus Proxy!
+288|`o(terakhir diketahui)
+289|Pencari Vend
+290|Masukkan nama atau ID item yang ingin Anda cari
+291|Cari :
+292|Cari
+293|Menampilkan vend dari dunia yang dikunjungi pengguna Zeus; riwayat 14 hari terakhir ditampilkan.
+294|Item tidak ditemukan:
+295|Item
+296|tidak ada vend yang menjualnya
+297|{0} vend
+298|Belum ada vend yang tercatat menjual item ini. Daftar bertambah seiring pengguna Zeus menjelajahi dunia.
+299|Halaman
+300|< Sebelumnya
+301|Berikutnya >
+302|Anda
+303|Pintasan
+304|Perintah yang ditetapkan dijalankan saat pintasan keyboard atau mouse ditekan ketika jendela game aktif.
+305|Belum ada pintasan.
+306|(juga berfungsi dalam obrolan)
+307|Hapus
+308|Tambah pintasan baru
+309|Tombol huruf, angka atau spasi juga menjalankan perintah saat mengetik dalam obrolan; disarankan menggunakan kombinasi Ctrl atau Alt atau tombol samping mouse (Mouse4, Mouse5).
+310|Pintasan
+311|Tombol ini juga menjalankan perintah saat mengetik dalam obrolan.
+312|Perintah
+313|Contoh: /topla, /win1, /win2, /daw, /cd 10, /host, /scan
+314|Batal
+315|Simpan
+316|Panel Host
+317|Taruhan sama.
+318|Taruhan tidak sama: selisih {0}.
+319|Taruhan terkumpul
+320|0 WL
+321|Pembayaran pemenang
+322|Pajak %
+323|Riwayat
+324|Riwayat pemain dari semua dunia yang dikunjungi selama sesi ini, terbaru di atas.
+325|Drop / Collect
+326|mengambil
+327|menjatuhkan
+328|`7(perkiraan)
+329|`2mengambil
+330|`4menjatuhkan
+331|`2ada
+332|`4tidak ada
+333|{0} Blue Gem Lock dan
+334|dari dunia
+335|dari dunia `w{0}`o
+336|Bahasa
+337|Pilihan bahasa
+338|Pesan, panel dan konsol Zeus ditampilkan dalam bahasa yang dipilih.
+339|Aktifkan

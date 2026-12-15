@@ -1,0 +1,339 @@
+1|Tumatakbo na ang proxy.
+2|Hindi mahanap ang IPv4 address ng server.
+3|Ang target server ay nakaturo sa lokal na proxy port.
+4|Naghihintay ng client
+5|Ang discovery response ay nagdudulot ng lokal na connection loop.
+6|Kumokonekta sa server
+7|Puno ang connection queue; kailangang kumonekta muli ang client.
+8|Isinara ng remote server ang koneksyon.
+9|Ang server redirect ay nagdudulot ng connection loop.
+10|`2Awtomatikong tinanggap ang access. `o
+11|`4Puno ang server. `oSumusubok muli ang Zeus `w({0}/{1})`o...
+12|`4Puno pa rin ang server. `oItinigil ang mga pagtatangkang kumonekta; pakisubukang mag-login muli mamaya.
+13|Na-drop: {0} {1}
+14|`2Matagumpay na nakakonekta ang proxy! `wZeus Proxy v{0} `oay aktibo at tumatakbo.
+15|`oI-type ang `w/proxy`o para sa mga command at impormasyon, o `w/options `opara sa feature settings.
+16|Nag-timeout ang server transfer; inihanda muli ang lokal na koneksyon.
+17|Hindi makakonekta sa server sa loob ng 10 segundo. Suriin ang address, port at ENet mode.
+18|`9Paggamit: `w{0}{1} `o- {2}
+19|`9Halimbawa:
+20|`w/me Mode: `2ON `o- Ipinapadala ang inyong mga mensahe gamit ang /me. I-type muli ang `w/me `opara i-off.
+21|`w/me Mode: `4OFF
+22|Roulette: {0} nakakuha ng {1}
+23|Ipinapakita ang impormasyon ng proxy at listahan ng mga command
+24|Ipinapakita ang balita at mga update ng Zeus Proxy
+25|Binubuksan ang feature settings panel
+26|Ino-on o ino-off ang Reme mode
+27|Ino-on o ino-off ang QQ mode
+28|Ino-on o ino-off ang Ping indicator
+29|Ino-on o ino-off ang Anti Gravity
+30|Ino-on o ino-off ang pag-teleport sa napiling tile gamit ang Shift + Left Click. Binubuksan ng /pathfinding map ang mapa, pinipili ng /pathfinding X Y ang target na tile.
+31|(May panganib na ma-Ban)
+32|Dino-drop ang lahat ng World Lock, Diamond Lock at Blue Gem Lock sa inventory
+33|Dino-drop ang tinukoy na bilang ng World Lock; kino-convert ang Diamond Lock kung kulang
+34|Nagda-drop ng halagang katumbas ng Diamond Lock: bawat 100 DL ay dino-drop bilang Blue Gem Lock (/dd 250 = 2 BGL + 50 DL); kino-convert ang BGL kung kulang ang DL
+35|Ino-on o ino-off ang Auto Access: awtomatikong tinatanggap ang mga alok na lock access
+36|Kinukulayan ang mga pinto: berde ang maaaring daanan, pula ang hindi maaaring daanan
+37|Binubuksan ang Wrench panel: pinipili ang aksyon (Pull, Kick, Ban) kapag nag-left click o right click sa player
+38|Permanenteng sine-save ang kasalukuyang settings
+39|Ipinapakita ang kasalukuyang balance ng World Lock, Diamond Lock at Blue Gem Lock at ang kabuuan nito
+40|Item finder panel: inililista ang mga vend na nagbebenta ng item mula pinakamura hanggang pinakamahal, pumapasok sa world kapag na-click (opsyonal na pag-teleport sa vend)
+41|Inililista ang mga player sa world kasama ang kanilang netID
+42|Nagsasagawa ng Pull, Kick o Ban sa player gamit ang bahagi ng kanyang pangalan
+43|Inililista ang mga item sa sahig ng world kasama ang kanilang dami
+44|Nagtatalaga ng command sa anumang keyboard key o mouse button (hal. Ctrl+Q = /topla, Mouse4 = /win1)
+45|Ino-on o ino-off ang Fast Drop: dino-drop ang buong stack ng item nang hindi binubuksan ang quantity window
+46|Host panel: posisyon ng dalawang player (/pos1, /pos2), mga taya sa sahig, nakolektang taya at payout
+47|Sine-save ang inyong kasalukuyang tile bilang posisyon ng una o pangalawang player
+48|Pumupunta sa posisyon ng dalawang player, kinokolekta ang mga taya at bumabalik sa panimulang posisyon
+49|Pumupunta sa posisyon ng nanalo at dino-drop ang payout matapos ibawas ang tax sa nakolektang taya
+50|Itinatakda ang Host tax (default 10%; maaari ring baguhin sa Host panel)
+51|Logs panel: mga drop/collect log ng lahat ng player (/droplog) at pinakabagong spin (/spinlog)
+52|Impormasyon ng world: sukat, lock, may-ari ng lock at access status
+53|Kinakalkula ang casino payout (default na tax 10%; /game 2dl, /game 1bgl 5)
+54|Calculator (/calc 37*95)
+55|Pumapasok sa tinukoy na world
+56|Bumabalik sa nakaraang world
+57|Lumalabas at pumapasok muli sa kasalukuyang world
+58|Lumalabas sa kasalukuyang world at bumabalik sa world selection screen
+59|Connection status, posisyon ng character at mga paboritong world
+60|Mode
+61|Ipinapakita ang Reme value sa mga resulta ng roulette.
+62|Ipinapakita ang QQ value sa mga resulta ng roulette.
+63|Indicator
+64|Ipinapakita ang latency sa tabi ng inyong username.
+65|Binabawasan ang epekto ng gravity.
+66|Pinto
+67|Display
+68|Berde ang mga pintong maaaring daanan, pula ang hindi maaaring daanan.
+69|Nagte-teleport sa napiling tile gamit ang Shift + Left Click.
+70|Isinasagawa ang napiling aksyon kapag na-click ang player. I-type ang /wrench para sa settings.
+71|Auto
+72|Access
+73|Awtomatikong tinatanggap ang access kapag binigyan kayo ng lock access.
+74|Huling
+75|Numero
+76|Ipinapakita ang huling numero ng roulette sa kanan ng pangalan ng player.
+77|Dino-drop ang buong stack ng item nang hindi binubuksan ang quantity window.
+78|(Gamitin nang may pag-iingat)
+79|Wrench Mode
+80|On
+81|Off
+82|Left Click
+83|Right Click
+84|Mga Update
+85|Mga Command
+86|Lahat ng command at paglalarawan
+87|Feature settings
+88|Wrench settings
+89|Permanenteng sine-save ang settings
+90|`wBalance: `oWalang lock.
+91|`wBalance: {0} `o- Kabuuan: `9{1} WL{2}
+92|`oHindi pa alam ang balance. Subukan muli pagkatapos mag-login sa game.
+93|Auto Pathfinding
+94|para mag-teleport sa harap ng vend
+95|Pinakabago
+96|na-update sa itaas
+97|Presyo:
+98|pataas (pinakamura sa itaas)
+99|pababa (pinakamahal sa itaas)
+100|`4Hindi mabasa ang item data. `oHindi mahanap ang items.dat file ng Growtopia.
+101|`4Hindi available ang vend network. `oTiyaking naka-login kayo sa Zeus.
+102|`4Hindi makakonekta sa vend network. `oSuriin ang inyong internet connection at subukan muli.
+103|`oNasa `w{0} `ona kayong world. Vend: `w{1}, {2}
+104|`4Hindi maabot ang vend. `oWalang bukas na daan patungo sa paligid ng vend.
+105|`oPumasok sa isang world para makita ang listahan ng mga player.
+106|`w{0} `o(ikaw) `7netID {1}
+107|`w{0} `7netID {1}
+108|{0} - {1} player
+109|Walang ibang player sa world.
+110|`4Maraming player ang tumugma: `w{0}`o. Mag-type ng mas kumpletong pangalan ng player.
+111|`oPumasok sa isang world para makita ang mga item sa sahig.
+112|{0} - Mga Item sa Sahig
+113|Walang item sa sahig ng world na ito.
+114|{0} uri, kabuuang {1} item
+115|- mga lock sa sahig: {0}
+116|`oKinansela ang pagdagdag ng bagong shortcut.
+117|`4Hindi pa nakatakda ang Pos {0} sa world na ito. `oTumayo sa posisyon ng player at i-type ang `w/pos{1} `o.
+118|`4Hindi alam ang posisyon. `oPumasok sa isang world, gumalaw at subukan muli.
+119|`wNa-save ang Pos {0}: `9{1}, {2}
+120|`7hindi nakatakda
+121|`w{0}, {1} `o- nasa sahig:
+122|`7walang taya
+123|Itakda ang Pos 1 dito
+124|Itakda ang Pos 2 dito
+125|Kolektahin ang mga taya
+126|Nanalo: Pos 1
+127|Nanalo: Pos 2
+128|I-reset ang nakolektang taya
+129|`4Hindi alam ang posisyon.
+130|`wHost: `oNakolekta ang mga taya. Kabuuang nakolekta: `9{0}
+131|`4Walang nakolektang taya. `oKolektahin muna ang mga taya gamit ang `w/topla `o.
+132|Host: Nanalo ang Pos {0}, payout {1} (tax {2}%).
+133|`4Hindi matagumpay ang payout. `oKulang ang Blue Gem Lock o Diamond Lock.
+134|`4Kulang ang balance.
+135|`4Hindi matagumpay ang payout. `oLalampas sa 200 ang World Lock kapag kinonvert ang lock; mag-drop muna ng ilan.
+136|`oWalang halagang dapat bayaran.
+137|`2Na-drop:
+138|`o({0} Diamond Lock ang kinonvert).
+139|Drop / Collect Logs
+140|Wala pang drop o collect log.
+141|Hindi sinasabi ng game kung sino ang nag-drop ng item; ipinapakita sa mga log na may markang "tantiya" ang player na pinakamalapit sa pinagbagsakan ng item.
+142|Mga Huling Spin
+143|Wala pang spin log.
+144|item {0}
+145|Hindi kilalang player
+146|`oPumasok sa isang world para makita ang impormasyon nito.
+147|`w{0} `o- May-ari: `w{1}`o - Access ninyo: {2}
+148|`oWorld na walang lock
+149|`wWorld: `9{0} `o({1}x{2}) `o- Mga player: `w{3} `o- Lock: {4}
+150|<taya> [tax %]
+151|Casino payout: ibinabawas ang tax sa kabuuan ng dalawang taya (default 10%).
+152|5% tax
+153|`wTaya: `9{0} `o- Kabuuan: `w{1} `o- Tax ({2}%): `4{3} `o- Para sa nanalo: `2{4}
+154|`2{0} Diamond Lock ang kinonvert sa {1} Blue Gem Lock.
+155|`wWrench Mode: `2ON `o- Left click: `w{0}`o, right click: `w{1}`o. Para sa settings, i-type ang `w/wrench`o.
+156|`wWrench Mode: `4OFF `o- Binubuksan ang profile window kapag na-click ang player.
+157|Reme: {0} - QQ: {1} - Ping: {2} - Anti Gravity: {3} - Pathfinding: {4} - Door Display: {5} - Wrench: {6} - Auto Access: {7} - Fast Drop: {8}
+158|`wAnti Gravity ay {0} na`o.
+159|`wAnti Gravity: `2ON `o- Binawasan ang gravity; awtomatikong ino-on sa bawat world.
+160|Magiging aktibo kapag pumasok kayo sa isang world.
+161|`wAnti Gravity: `4OFF `o- Bumalik sa normal ang gravity.
+162|`wPathfinding ay {0} na`o.
+163|`wPathfinding: `2ON `o- Gamitin ang `wShift + Left Click `opara mag-teleport sa napiling tile. `4(May panganib na ma-Ban)
+164|`wPathfinding: `4OFF `o- Normal na gumagana ang mga click.
+165|<dami>
+166|Nagda-drop ng World Lock (1-200); kino-convert ang Diamond Lock kung kulang.
+167|Nagda-drop ng Diamond Lock; bawat 100 DL ay dino-drop bilang Blue Gem Lock.
+168|Na-drop:
+169|`4Hindi makapag-drop. `oPumasok muna sa isang world.
+170|`oHindi pa tapos ang nakaraang drop.
+171|`oWalang lock na maaaring i-drop.
+172|`2Na-drop: {0}`o.
+173|`4Hindi makapag-drop. `oLalampas sa 200 ang World Lock kapag kinonvert ang lock; mag-drop muna ng ilan.
+174|`4Hindi makapag-drop. `oLalampas sa 200 ang Diamond Lock kapag kinonvert ang Blue Gem Lock; mag-drop muna ng ilan.
+175|`2Na-drop: {0} `o({1}{2} Diamond Lock ang kinonvert).
+176|`o({0} Blue Gem Lock ang kinonvert).
+177|`wDoor Display: `2ON `o- Kinukulayan ang mga pinto kapag pumapasok sa isang world.
+178|`wDoor Display: `4OFF
+179|`wDoor Display: `4OFF `o- Ibinalik ang orihinal na hitsura ng mga pinto.
+180|`wDoor Display: `2ON `o- Walang pinto sa world na ito.
+181|`wDoor Display: `2ON `o- Ipinapakita ang `2{0} maaaring daanan `o(berde), `4{1} hindi maaaring daanan `o(pula) na pinto.
+182|`wAccount UID: `^{0}
+183|`o- `wBalance: {0}
+184|`o- `wBalance: `oWalang lock
+185|hindi matukoy ang target na tile
+186|`4Nabigo ang Pathfinding: {0}.
+187|`2Pathfinding: {0} tile. {1}
+188|pumasok muna sa isang world
+189|hindi mabasa ang item data
+190|hindi mabasa ang world map
+191|hindi maabot ang target
+192|`2Pathfinding: 0 tile. {0}
+193|May {0} pang player sa world.
+194|`4Hindi makapag-Relog. `oPumasok muna sa isang world.
+195|`oRelog: lumalabas at pumapasok muli sa `w{0}`o...
+196|`4Hindi ma-save ang settings: `owalang nakatakdang save location.
+197|`2Permanenteng na-save ang inyong settings. `oGagamitin ng Zeus ang settings na ito sa bawat pagbukas: {0}
+198|`4Hindi ma-save ang settings: `o
+199|`wBagong shortcut: `oPindutin ang nais na keyboard key o mouse button habang nasa game window (hal. `wCtrl+Q`o, `wMouse4`o). Pindutin ang `wEsc`o para kanselahin.
+200|`wTinanggal ang shortcut: `9{0}
+201|`4Hanggang 64 shortcut lamang ang maaaring idagdag.
+202|`2Na-save ang shortcut: `9{0} `o-> `w{1}
+203|`wHost: `oNa-reset ang nakolektang taya.
+204|`2Na-save ang settings. `o
+205|`2Nailapat ang settings. `o
+206|`2ON`o
+207|`4OFF`o
+208|`wKoneksyon: `2{0} `o- World: `w{1} `o- Player: `w{2} `o- Ping: `{3}{4} ms
+209|`wPing Indicator: `2ON `o- Ipinapakita ang latency sa kaliwa ng inyong pangalan (Growtopia scale): `2berde `omas mababa sa 200 ms, `9dilaw `o200-299 ms, `8orange `o300-399 ms, `4pula `o400 ms pataas.
+210|`wPing Indicator: `4OFF `o- Ibinalik ang orihinal na hitsura ng inyong pangalan.
+211|`oHindi pa alam ang posisyon. Ipapakita ito kapag pumasok kayo sa isang world at gumalaw.
+212|`wPosisyon ng character (tile): `o{0}
+213|`oWala pang laman ang listahan ng inyong mga paboritong world. Maaari kayong magdagdag sa seksyong `wSettings `ong desktop panel.
+214|`wMga paboritong world ({0}): `o
+215|`4Walang nakaraang world na maaaring balikan. `oMagagamit ang `w/back `opagkatapos lumipat ng world.
+216|Ino-on/ino-off ang teleport, binubuksan ang mapa o pinipili ang target na tile.
+217|on/off
+218|mga pinto
+219|`wFast Drop: `2ON `o- Dino-drop ang buong stack ng item nang hindi binubuksan ang quantity window.
+220|`wFast Drop: `4OFF
+221|`wHost tax: `9{0}%
+222|Porsyento ng Host tax na ibinabawas sa payout ng nanalo.
+223|world
+224|<expression>
+225|Calculator: + - * / % at mga panaklong.
+226|exit
+227|`4Hindi makalabas. `oWala kayo sa isang world.
+228|`oLumalabas {0}...
+229|`4Hindi mahanap ang dialogtest.txt.
+230|`wAuto Access: `2ON `o- Awtomatikong tinatanggap ang access kapag binigyan kayo ng lock access.
+231|`wAuto Access: `4OFF `o- Manu-manong tinatanggap ang mga alok na access.
+232|`4Walang koneksyon sa server. `oMag-login muna sa game.
+233|`oWalang tugon ang server sa /mods.
+234|`wReme Mode: `2ON `o- Idaragdag ang Reme value sa tabi ng mga resulta ng roulette (halimbawa: 23 -> Reme 5).
+235|`wReme Mode: `4OFF `o- Hindi idaragdag ang Reme value sa mga resulta ng roulette.
+236|`wQQ Mode: `2ON `o- Idaragdag ang QQ value sa tabi ng mga resulta ng roulette (halimbawa: 23 -> QQ 3).
+237|`wQQ Mode: `4OFF `o- Hindi idaragdag ang QQ value sa mga resulta ng roulette.
+238|<world>
+239|Pumapasok sa tinukoy na world.
+240|`4Hindi kilalang Zeus command. `oI-type ang `w/proxy `opara makita ang lahat ng command.
+241|`4Hindi valid ang pangalan ng world. `oDapat binubuo ang pangalan ng world ng 1-24 letra o numero.
+242|`4Walang koneksyon sa server. `oMag-login muna sa game at pumasok sa isang world.
+243|`oHiniling ang paglipat ng world: `w{0}`o. Naghihintay ng tugon ng server...
+244|`oPumasok sa isang world para buksan ang mapa.
+245|`oPiliin ang target para sa session na ito gamit ang `w/pathfinding X Y `o.
+246|Pumasok ang player:
+247|Umalis ang player:
+248|Nakolekta: {0} {1}
+249|Bumalik sa world selection screen.
+250|Host panel: posisyon ng dalawang player, mga taya sa sahig, /topla at payout na may tax gamit ang /win1 /win2.
+251|Mga drop/collect log ng lahat ng player at pinakabagong spin (/droplog, /spinlog).
+252|Maaaring magtalaga ng command sa anumang keyboard key o mouse button.
+253|Listahan ng mga item sa sahig at pag-drop nang hindi binubuksan ang window.
+254|Paggamit ng Pull, Kick at Ban gamit ang bahagi ng pangalan ng player.
+255|Kasalukuyang balance: World Lock, Diamond Lock, Blue Gem Lock at kabuuan.
+256|Paghahanap ng item (kasama ang rarity), listahan ng player at impormasyon ng world.
+257|Casino payout calculator, calculator at paglabas sa world.
+258|Agad na nagsasagawa ng Pull, Kick o Ban sa mga player gamit ang left click at right click.
+259|Ipinapakita ang balita ng Zeus Proxy sa panel na ito sa bawat pagbukas.
+260|Console
+261|Live event feed: chat, mga resulta ng roulette, mga player na pumapasok at umaalis.
+262|Agad na dino-drop ang World Lock, Diamond Lock at Blue Gem Lock.
+263|Berde ang mga pintong maaaring daanan, pula ang hindi maaaring daanan.
+264|Pag-teleport sa napiling tile gamit ang Shift + Left Click.
+265|Nakakonekta ang lokal na client.
+266|Nakakonekta ang game client sa proxy.
+267|Matagumpay na nakakonekta sa remote server.
+268|Nakakonekta sa Growtopia server.
+269|Naputol ang koneksyon sa server; kumokonekta muli ang game.
+270|Na-disconnect ang client.
+271|Isinara ng game client ang koneksyon.
+272|Matagumpay na nakakonekta ang proxy
+273|Matagumpay na naka-login sa Growtopia. Enjoy sa paglalaro!
+274|Na-load ang mapa:
+275|Pumasok sa world:
+276|item
+277|Ang Zeus Proxy ay isang utility na tumatakbo sa pagitan ng game client at server. Agad nitong ipinapakita ang mga resulta ng roulette, nagbibigay ng unlimited camera zoom-out at nag-aalok ng mga command na nakalista sa ibaba.
+278|Mga Panel
+279|Mga Feature
+280|Impormasyon at Tools
+281|World
+282|Settings Panel
+283|Balita
+284|Isara
+285|Zeus Settings
+286|Wrench Settings
+287|Salamat sa paggamit ng Zeus Proxy!
+288|`o(huling nalaman)
+289|Vend Finder
+290|Ilagay ang pangalan o ID ng item na nais hanapin
+291|Hanapin :
+292|Hanapin
+293|Inililista ang mga vend sa mga world na binisita ng mga Zeus user; ipinapakita ang mga record mula sa nakaraang 14 na araw.
+294|Hindi mahanap ang item:
+295|Mga Item
+296|walang vend na nagbebenta nito
+297|{0} vend
+298|Wala pang nakarecord na vend na nagbebenta ng item na ito. Lumalaki ang listahan habang nag-e-explore ng mga world ang mga Zeus user.
+299|Page
+300|< Nakaraan
+301|Susunod >
+302|Ikaw
+303|Mga Shortcut
+304|Gumagana ang nakatalagang command kapag pinindot ang keyboard o mouse shortcut habang aktibo ang game window.
+305|Wala pang shortcut.
+306|(gumagana rin sa chat)
+307|Tanggalin
+308|Magdagdag ng shortcut
+309|Gumagana rin ang single-letter key, number key o spacebar habang nagta-type sa chat; inirerekomenda ang paggamit ng kombinasyon na may Ctrl o Alt o mga side button ng mouse (Mouse4, Mouse5).
+310|Shortcut
+311|Gumagana rin ang command ng key na ito habang nagta-type sa chat.
+312|Command
+313|Halimbawa: /topla, /win1, /win2, /daw, /cd 10, /host, /scan
+314|Kanselahin
+315|I-save
+316|Host Panel
+317|Magkapantay ang mga taya.
+318|Hindi magkapantay ang mga taya: diperensya {0}.
+319|Nakolektang taya
+320|0 WL
+321|Payout ng nanalo
+322|Tax %
+323|Mga Log
+324|Mga log ng player sa lahat ng world na binisita sa session na ito, pinakabago sa itaas.
+325|Drop / Collect
+326|nag-collect
+327|nag-drop
+328|`7(tantiya)
+329|`2nag-collect
+330|`4nag-drop
+331|`2meron
+332|`4wala
+333|{0} Blue Gem Lock at
+334|sa world
+335|sa world na `w{0} `o
+336|Wika
+337|Pagpili ng wika
+338|Ang mga mensahe, panel at console ng Zeus ay ipinapakita sa napiling wika.
+339|Paganahin

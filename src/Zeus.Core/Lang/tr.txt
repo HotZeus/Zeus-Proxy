@@ -1,0 +1,339 @@
+1|Proxy zaten çalışıyor.
+2|Sunucunun IPv4 adresi bulunamadı.
+3|Hedef sunucu yerel proxy portuna işaret ediyor.
+4|İstemci bekleniyor
+5|Keşif yanıtı yerel bağlantı döngüsü oluşturuyor.
+6|Sunucuya bağlanıyor
+7|Bağlantı kuyruğu doldu; istemci yeniden bağlanmalı.
+8|Uzak sunucu bağlantıyı kapattı.
+9|Sunucu yönlendirmesi bağlantı döngüsü oluşturuyor.
+10|`2Erişim otomatik kabul edildi. `o
+11|`4Sunucu dolu. `oZeus tekrar deniyor `w({0}/{1})`o...
+12|`4Sunucu hâlâ dolu. `oBağlantı denemeleri durduruldu; lütfen daha sonra tekrar giriş yapın.
+13|Bırakıldı: {0} {1}
+14|`2Proxy bağlantısı başarıyla kuruldu! `wZeus Proxy v{0} `oaktif ve çalışıyor.
+15|`oKomutlar ve bilgiler için `w/proxy`o, özellik ayarları için `w/options `oyazın.
+16|Sunucu geçişi zaman aşımına uğradı; yerel bağlantı yeniden hazırlandı.
+17|Sunucuya 10 saniye içinde ulaşılamadı. Adresi, portu ve ENet modunu kontrol edin.
+18|`9Kullanım: `w{0}{1} `o- {2}
+19|`9Örnek:
+20|`w/me Modu: `2AÇIK `o- Mesajlarınız /me ile gönderilir. Kapatmak için tekrar `w/me `oyazın.
+21|`w/me Modu: `4KAPALI
+22|Rulet: {0} {1} çevirdi
+23|Proxy bilgilerini ve komut listesini görüntüler
+24|Zeus Proxy haberlerini ve yenilikleri gösterir
+25|Özellik ayarları panelini açar
+26|Reme modunu açar veya kapatır
+27|QQ modunu açar veya kapatır
+28|Ping göstergesini açar veya kapatır
+29|Anti Gravity özelliğini açar veya kapatır
+30|Shift + Sol Tık ile seçilen karoya ışınlanmayı açar veya kapatır. /pathfinding map haritayı açar, /pathfinding X Y hedef karoyu seçer.
+31|(Ban riski taşır)
+32|Envanterdeki tüm World Lock, Diamond Lock ve Blue Gem Lock'ları bırakır
+33|Belirtilen sayıda World Lock bırakır; yetmezse Diamond Lock bozar
+34|Diamond Lock cinsinden bırakır: yüzlükler Blue Gem Lock olarak gider (/dd 250 = 2 BGL + 50 DL); DL yetmezse BGL bozar
+35|Oto erişimi açar veya kapatır: kilit erişimi teklifleri otomatik kabul edilir
+36|Kapıları renklendirir: geçebileceğiniz kapılar yeşil, geçemeyecekleriniz kırmızı görünür
+37|Wrench panelini açar: bir oyuncuya sol veya sağ tıklandığında uygulanacak işlemi (Pull, Kick, Ban) seçer
+38|Geçerli ayarları kalıcı olarak kaydeder
+39|Anlık World Lock, Diamond Lock ve Blue Gem Lock bakiyesini ve toplamını gösterir
+40|Eşya bul paneli: eşyayı satan vendleri ucuzdan pahalıya listeler, tıklayınca o dünyaya gider (isteğe bağlı vende ışınlar)
+41|Dünyadaki oyuncuları netID ile listeler
+42|İsmin bir kısmıyla dünyadaki oyuncuyu çeker, atar veya yasaklar
+43|Dünyada yerde duran eşyaları adetleriyle listeler
+44|Klavyedeki herhangi bir tuşa veya fare tuşuna komut atar (ör. Ctrl+Q = /topla, Mouse4 = /win1)
+45|Fast Drop'u açar veya kapatır: bırakılan eşyanın tamamı adet penceresi açılmadan bırakılır
+46|Host paneli: iki oyuncunun yeri (/pos1, /pos2), yerdeki bahisler, toplanan bahis ve ödeme
+47|Bulunduğunuz karoyu 1. veya 2. oyuncunun yeri olarak kaydeder
+48|İki oyuncunun yerine gidip bahisleri toplar ve başladığınız yere döner
+49|Kazananın yerine gider ve toplanan bahisten vergiyi düşüp ödemeyi bırakır
+50|Host vergisini ayarlar (varsayılan %10; host panelinden de değişir)
+51|Kayıt paneli: tüm oyuncuların drop/collect kayıtları (/droplog) ve son spinleri (/spinlog)
+52|Dünya bilgisi: boyut, kilit, kilit sahibi ve erişim durumu
+53|Casino ödemesini hesaplar (varsayılan %10 vergi; /game 2dl, /game 1bgl 5)
+54|Hesap makinesi (/calc 37*95)
+55|Belirtilen dünyaya geçiş yapar
+56|Önceki dünyaya döner
+57|Bulunduğunuz dünyadan çıkıp yeniden girer
+58|Bulunduğunuz dünyadan çıkıp dünya seçim ekranına döner
+59|Bağlantı durumu, karakter konumu ve favori dünyalar
+60|Modu
+61|Rulet sonuçlarında Reme değerini gösterir.
+62|Rulet sonuçlarında QQ değerini gösterir.
+63|Göstergesi
+64|Gecikmeyi kullanıcı adının yanında gösterir.
+65|Yerçekimi etkisini azaltır.
+66|Kapı
+67|Görünümü
+68|Geçebileceğiniz kapılar yeşil, geçemeyecekleriniz kırmızı görünür.
+69|Shift + Sol Tık ile seçilen karoya ışınlar.
+70|Oyunculara tıklandığında seçilen işlemi uygular. Ayarlar için /wrench yazın.
+71|Oto
+72|Erişim
+73|Bir kilide yetkili eklendiğinizde erişimi otomatik kabul eder.
+74|Son
+75|Sayı
+76|Oyuncu isminin sağında çevirdiği son rulet sayısını gösterir.
+77|Bir eşya bırakıldığında adet penceresi açılmadan tamamı bırakılır.
+78|(Dikkatli kullanın)
+79|Wrench Modu
+80|Açık
+81|Kapalı
+82|Sol Tık
+83|Sağ Tık
+84|Yenilikler
+85|Komutlar
+86|Tüm komutlar ve açıklamaları
+87|Özellik ayarları
+88|Wrench ayarları
+89|Ayarları kalıcı olarak kaydeder
+90|`wBakiye: `oKilit bulunmuyor.
+91|`wBakiye: {0} `o- Toplam: `9{1} WL{2}
+92|`oBakiye henüz bilinmiyor. Oyuna giriş yaptıktan sonra tekrar deneyin.
+93|Otomatik Pathfinding
+94|ile vendin önüne ışınlan
+95|En Son
+96|güncellenenler üstte
+97|Fiyat:
+98|artan (en ucuz üstte)
+99|azalan (en pahalı üstte)
+100|`4Eşya verileri okunamadı. `oGrowtopia'nın items.dat dosyası bulunamadı.
+101|`4Vend ağı kullanılamıyor. `oZeus'a giriş yaptığınızdan emin olun.
+102|`4Vend ağına ulaşılamadı. `oİnternet bağlantınızı kontrol edip tekrar deneyin.
+103|`oZaten `w{0} `odünyasındasınız. Vend: `w{1}, {2}
+104|`4Vende ulaşılamıyor. `oVendin çevresine giden açık bir yol yok.
+105|`oOyuncu listesi için bir dünyaya girin.
+106|`w{0} `o(sen) `7netID {1}
+107|`w{0} `7netID {1}
+108|{0} - {1} oyuncu
+109|Dünyada başka oyuncu yok.
+110|`4Birden fazla oyuncu eşleşti: `w{0}`o. Oyuncu adını daha ayrıntılı yazın.
+111|`oYerdeki eşyalar için bir dünyaya girin.
+112|{0} - Yerdeki Eşyalar
+113|Bu dünyada yerde eşya yok.
+114|{0} çeşit, toplam {1} adet
+115|- yerdeki kilitler: {0}
+116|`oYeni kısayol ekleme iptal edildi.
+117|`4Pos {0} bu dünyada ayarlanmamış. `oOyuncunun yerinde durup `w/pos{1} `oyazın.
+118|`4Konum bilinmiyor. `oBir dünyaya girip hareket ettikten sonra tekrar deneyin.
+119|`wPos {0} kaydedildi: `9{1}, {2}
+120|`7ayarlanmadı
+121|`w{0}, {1} `o- yerde:
+122|`7bahis yok
+123|Pos 1 burası
+124|Pos 2 burası
+125|Bahisleri topla
+126|Kazanan: Pos 1
+127|Kazanan: Pos 2
+128|Toplananı sıfırla
+129|`4Konum bilinmiyor.
+130|`wHost: `oBahisler toplandı. Toplanan: `9{0}
+131|`4Toplanan bahis yok. `oÖnce `w/topla `oile bahisleri toplayın.
+132|Host: Pos {0} kazandı, ödeme {1} (vergi %{2}).
+133|`4Ödeme yapılamadı. `oYeterli Blue Gem Lock veya Diamond Lock yok.
+134|`4Yetersiz bakiye.
+135|`4Ödeme yapılamadı. `oKilit bozulursa World Lock sayısı 200'ü aşar; önce bir kısmını bırakın.
+136|`oÖdenecek bir miktar yok.
+137|`2Bırakıldı:
+138|`o({0} Diamond Lock bozuldu).
+139|Drop / Collect Kayıtları
+140|Henüz bir drop veya collect kaydı yok.
+141|Oyun, eşyayı kimin bıraktığını bildirmez; "tahmini" yazan kayıtlarda eşyanın düştüğü yere en yakın oyuncu gösterilir.
+142|Son Spinler
+143|Henüz bir spin kaydı yok.
+144|eşya {0}
+145|Bilinmeyen oyuncu
+146|`oDünya bilgisi için bir dünyaya girin.
+147|`w{0} `o- Sahibi: `w{1}`o - Erişiminiz: {2}
+148|`oKilitsiz dünya
+149|`wDünya: `9{0} `o({1}x{2}) `o- Oyuncu: `w{3} `o- Kilit: {4}
+150|<bahis> [vergi %]
+151|Casino ödemesi: iki bahsin toplamından vergi düşülür (varsayılan %10).
+152|%5 vergi
+153|`wBahis: `9{0} `o- Toplam: `w{1} `o- Vergi (%{2}): `4{3} `o- Kazanana: `2{4}
+154|`2{0} Diamond Lock, {1} Blue Gem Lock'a çevrildi.
+155|`wWrench Modu: `2AÇIK `o- Sol tık: `w{0}`o, sağ tık: `w{1}`o. Ayarlar için `w/wrench`o.
+156|`wWrench Modu: `4KAPALI `o- Oyunculara tıklandığında profil penceresi açılır.
+157|Reme: {0} - QQ: {1} - Ping: {2} - Anti Gravity: {3} - Pathfinding: {4} - Kapı Görünümü: {5} - Wrench: {6} - Oto Erişim: {7} - Fast Drop: {8}
+158|`wAnti Gravity zaten {0}`o.
+159|`wAnti Gravity: `2AÇIK `o- Yerçekimi azaltıldı; her dünyada kendiliğinden açılır.
+160|Bir dünyaya girdiğinizde devreye girecek.
+161|`wAnti Gravity: `4KAPALI `o- Yerçekimi normale döndü.
+162|`wPathfinding zaten {0}`o.
+163|`wPathfinding: `2AÇIK `o- `wShift + Sol Tık `oile seçilen karoya ışınlanılır. `4(Ban riski taşır)
+164|`wPathfinding: `4KAPALI `o- Tıklamalar normal çalışıyor.
+165|<miktar>
+166|World Lock bırakır (1-200); yetmezse Diamond Lock bozar.
+167|Diamond Lock bırakır; yüzlükler Blue Gem Lock olarak gider.
+168|Bırakıldı:
+169|`4Bırakma yapılamadı. `oÖnce bir dünyaya girin.
+170|`oÖnceki bırakma işlemi henüz tamamlanmadı.
+171|`oBırakılacak kilit bulunmuyor.
+172|`2Bırakıldı: {0}`o.
+173|`4Bırakma yapılamadı. `oKilit bozulursa World Lock sayısı 200'ü aşar; önce bir kısmını bırakın.
+174|`4Bırakma yapılamadı. `oBlue Gem Lock bozulursa Diamond Lock sayısı 200'ü aşar; önce bir kısmını bırakın.
+175|`2Bırakıldı: {0} `o({1}{2} Diamond Lock bozuldu).
+176|`o({0} Blue Gem Lock bozuldu).
+177|`wKapı Görünümü: `2AÇIK `o- Bir dünyaya girildiğinde kapılar renklendirilir.
+178|`wKapı Görünümü: `4KAPALI
+179|`wKapı Görünümü: `4KAPALI `o- Kapıların gerçek görünümü geri yüklendi.
+180|`wKapı Görünümü: `2AÇIK `o- Bu dünyada kapı bulunmuyor.
+181|`wKapı Görünümü: `2AÇIK `o- `2{0} geçilebilir `o(yeşil), `4{1} geçilemez `o(kırmızı) kapı gösteriliyor.
+182|`wHesap UID: `^{0}
+183|`o- `wBakiye: {0}
+184|`o- `wBakiye: `oKilit bulunmuyor
+185|hedef karo belirlenemedi
+186|`4Pathfinding başarısız: {0}.
+187|`2Pathfinding: {0} karo. {1}
+188|önce bir dünyaya girin
+189|eşya verileri okunamadı
+190|dünya haritası okunamadı
+191|hedefe ulaşılamıyor
+192|`2Pathfinding: 0 karo. {0}
+193|Dünyada {0} oyuncu daha var.
+194|`4Relog yapılamadı. `oÖnce bir dünyaya girin.
+195|`oRelog: `w{0} `odünyasından çıkılıp tekrar giriliyor...
+196|`4Ayarlar kaydedilemedi: `okayıt konumu tanımlı değil.
+197|`2Ayarlarınız kalıcı olarak kaydedildi. `oZeus her açılışta bu ayarlarla başlayacak: {0}
+198|`4Ayarlar kaydedilemedi: `o
+199|`wYeni kısayol: `oOyun penceresinde kullanmak istediğiniz tuşa veya fare tuşuna basın (ör. `wCtrl+Q`o, `wMouse4`o). İptal etmek için `wEsc`o.
+200|`wKısayol kaldırıldı: `9{0}
+201|`4En fazla 64 kısayol eklenebilir.
+202|`2Kısayol kaydedildi: `9{0} `o-> `w{1}
+203|`wHost: `oToplanan bahis sıfırlandı.
+204|`2Ayarlar kaydedildi. `o
+205|`2Ayarlar uygulandı. `o
+206|`2AÇIK`o
+207|`4KAPALI`o
+208|`wBağlantı: `2{0} `o- Dünya: `w{1} `o- Oyuncu: `w{2} `o- Ping: `{3}{4} ms
+209|`wPing Göstergesi: `2AÇIK `o- Gecikmeniz adınızın solunda gösterilir (Growtopia ölçeği): `2yeşil `o200 ms altı, `9sarı `o200-299 ms, `8turuncu `o300-399 ms, `4kırmızı `o400 ms ve üzeri.
+210|`wPing Göstergesi: `4KAPALI `o- Adınız eski haline döndü.
+211|`oKonum henüz bilinmiyor. Bir dünyaya girip hareket ettiğinizde gösterilir.
+212|`wKarakter konumu (karo): `o{0}
+213|`oFavori dünya listeniz henüz boş. Masaüstü panelindeki `wAyarlar `obölümünden ekleyebilirsiniz.
+214|`wFavori dünyalar ({0}): `o
+215|`4Geri dönülecek dünya yok. `oBir dünyadan diğerine geçtikten sonra `w/back `okullanılabilir.
+216|Işınlanmayı açar/kapatır, haritayı açar veya hedef karoyu seçer.
+217|aç/kapat
+218|kapılar
+219|`wFast Drop: `2AÇIK `o- Bir eşya bırakıldığında adet penceresi açılmadan tamamı bırakılır.
+220|`wFast Drop: `4KAPALI
+221|`wHost vergisi: `9%{0}
+222|Kazananın ödemesinden düşülen host vergisi yüzdesi.
+223|dünya
+224|<işlem>
+225|Hesap makinesi: + - * / % ve parantez.
+226|çık
+227|`4Çıkış yapılamadı. `oBir dünyada değilsiniz.
+228|`o{0} çıkılıyor...
+229|`4dialogtest.txt bulunamadi.
+230|`wOto Erişim: `2AÇIK `o- Bir kilide yetkili eklendiğinizde erişim otomatik kabul edilir.
+231|`wOto Erişim: `4KAPALI `o- Erişim teklifleri elle kabul edilir.
+232|`4Sunucu bağlantısı yok. `oÖnce oyuna giriş yapın.
+233|`oSunucu /mods isteğine yanıt vermedi.
+234|`wReme Modu: `2AÇIK `o- Rulet sonuçlarının yanına Reme değeri eklenecek (örnek: 23 -> Reme 5).
+235|`wReme Modu: `4KAPALI `o- Rulet sonuçlarına Reme değeri eklenmeyecek.
+236|`wQQ Modu: `2AÇIK `o- Rulet sonuçlarının yanına QQ değeri eklenecek (örnek: 23 -> QQ 3).
+237|`wQQ Modu: `4KAPALI `o- Rulet sonuçlarına QQ değeri eklenmeyecek.
+238|<dunya>
+239|Belirtilen dünyaya geçer.
+240|`4Bilinmeyen Zeus komutu. `oTüm komutları görmek için `w/proxy `oyazın.
+241|`4Geçersiz dünya adı. `oDünya adı 1-24 harf veya rakamdan oluşmalı.
+242|`4Sunucu bağlantısı yok. `oÖnce oyuna giriş yapıp bir dünyaya girin.
+243|`oDünya geçişi istendi: `w{0}`o. Sunucunun yanıtı bekleniyor...
+244|`oHaritayı açmak için bir dünyaya girin.
+245|`oBu oturumda hedefi `w/pathfinding X Y `oile seçin.
+246|Oyuncu geldi:
+247|Oyuncu ayrıldı:
+248|Toplandı: {0} {1}
+249|Dünya seçim ekranına dönüldü.
+250|Host paneli: iki oyuncunun yeri, yerdeki bahisler, /topla ve /win1 /win2 ile vergili ödeme.
+251|Tüm oyuncuların drop/collect kayıtları ve son spinleri (/droplog, /spinlog).
+252|Klavyedeki her tuşa ve fare tuşlarına komut atanır.
+253|Yerdeki eşyalar listesi ve pencere açılmadan bırakma.
+254|İsmin bir kısmıyla oyuncu çekme, atma ve yasaklama.
+255|Anlık bakiye: World Lock, Diamond Lock, Blue Gem Lock ve toplam.
+256|Eşya arama (nadirlikle), oyuncu listesi ve dünya bilgisi.
+257|Casino ödeme hesabı, hesap makinesi ve dünyadan çıkış.
+258|Sol ve sağ tık ile oyunculara anında Pull, Kick veya Ban uygulanır.
+259|Zeus Proxy haberleri her açılışta bu panelde gösterilir.
+260|Konsol
+261|Canlı olay akışı: sohbet, rulet sonuçları, giren ve çıkan oyuncular.
+262|World Lock, Diamond Lock ve Blue Gem Lock'lar anında bırakılır.
+263|Geçebildiğiniz kapılar yeşil, geçemedikleriniz kırmızı görünür.
+264|Shift + Sol Tık ile seçilen karoya ışınlanma.
+265|Yerel istemci bağlandı.
+266|Oyun istemcisi proxy'ye bağlandı.
+267|Uzak sunucuyla bağlantı kuruldu.
+268|Growtopia sunucusuna bağlanıldı.
+269|Sunucu bağlantısı kapandı; oyun yeniden bağlanıyor.
+270|İstemci ayrıldı.
+271|Oyun istemcisi bağlantıyı kapattı.
+272|Proxy bağlantısı başarıyla kuruldu
+273|Growtopia'ya giriş yapıldı. İyi oyunlar!
+274|Harita okundu:
+275|Dünyaya girildi:
+276|eşya
+277|Zeus Proxy, oyun istemcisi ile sunucu arasında çalışan bir yardımcı yazılımdır. Rulet sonuçlarını anında gösterir, sınırsız kamera uzaklaştırması sağlar ve aşağıda listelenen komutları sunar.
+278|Paneller
+279|Özellikler
+280|Bilgi ve Araçlar
+281|Dünya
+282|Ayarlar Paneli
+283|Haberler
+284|Kapat
+285|Zeus Ayarları
+286|Wrench Ayarları
+287|Zeus Proxy'yi kullandığınız için teşekkürler!
+288|`o(son bilinen)
+289|Vend Bulucu
+290|Bulmak istediğiniz eşyanın adını veya ID'sini yazın
+291|Ara :
+292|Ara
+293|Zeus kullanıcılarının gezdiği dünyalardaki vendler listelenir; son 14 günün kayıtları gösterilir.
+294|Eşya bulunamadı:
+295|Eşyalar
+296|satan vend yok
+297|{0} vend
+298|Bu eşyayı satan bir vend henüz kayıtlı değil. Zeus kullanıcıları dünya gezdikçe liste büyür.
+299|Sayfa
+300|< Önceki
+301|Sonraki >
+302|Sen
+303|Kısayollar
+304|Oyun penceresi öndeyken klavye veya fare kısayoluna basıldığında atanan komut çalışır.
+305|Henüz kısayol yok.
+306|(sohbette de çalışır)
+307|Kaldır
+308|Yeni kısayol ekle
+309|Tek harf, rakam veya boşluk tuşu sohbet yazarken de çalışır; Ctrl veya Alt ile birlikte ya da fare yan tuşlarıyla (Mouse4, Mouse5) kullanılması önerilir.
+310|Kısayol
+311|Bu tuş sohbet yazarken de komutu çalıştırır.
+312|Komut
+313|Örnek: /topla, /win1, /win2, /daw, /cd 10, /host, /scan
+314|Vazgeç
+315|Kaydet
+316|Host Paneli
+317|Bahisler eşit.
+318|Bahisler eşit değil: fark {0}.
+319|Toplanan bahis
+320|0 WL
+321|Kazanana ödeme
+322|Vergi %
+323|Kayıtlar
+324|Bu oturumda girilen tüm dünyalardaki oyuncuların kayıtları, en yenisi üstte.
+325|Drop / Collect
+326|aldı
+327|bıraktı
+328|`7(tahmini)
+329|`2aldı
+330|`4bıraktı
+331|`2var
+332|`4yok
+333|{0} Blue Gem Lock ve
+334|Dünyadan
+335|`w{0} `odünyasından
+336|Dil
+337|Dil seçimi
+338|Zeus mesajları, panelleri ve konsolu seçilen dilde gösterilir.
+339|Etkinleştir

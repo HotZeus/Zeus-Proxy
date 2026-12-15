@@ -1,0 +1,339 @@
+1|Proxy is already running.
+2|The server's IPv4 address could not be found.
+3|The target server points to the local proxy port.
+4|Waiting for client
+5|The discovery response creates a local connection loop.
+6|Connecting to server
+7|The connection queue is full; the client must reconnect.
+8|The remote server closed the connection.
+9|The server redirect creates a connection loop.
+10|`2Access automatically accepted. `o
+11|`4Server is full. `oZeus is retrying `w({0}/{1})`o...
+12|`4Server is still full. `oConnection attempts have stopped; please try logging in again later.
+13|Dropped: {0} {1}
+14|`2Proxy connection established successfully! `wZeus Proxy v{0} `ois active and running.
+15|`oType `w/proxy`o for commands and information, or `w/options `ofor feature settings.
+16|Server transfer timed out; the local connection has been reset.
+17|Could not reach the server within 10 seconds. Check the address, port and ENet mode.
+18|`9Usage: `w{0}{1} `o- {2}
+19|`9Example:
+20|`w/me Mode: `2ON `o- Your messages are sent using /me. Type `w/me `oagain to disable.
+21|`w/me Mode: `4OFF
+22|Roulette: {0} rolled {1}
+23|Displays proxy information and the command list
+24|Displays Zeus Proxy news and updates
+25|Opens the feature settings panel
+26|Enables or disables Reme mode
+27|Enables or disables QQ mode
+28|Enables or disables the Ping indicator
+29|Enables or disables Anti Gravity
+30|Enables or disables teleporting to the selected tile with Shift + Left Click. /pathfinding map opens the map, /pathfinding X Y selects the target tile.
+31|(Risk of Ban)
+32|Drops all World Locks, Diamond Locks and Blue Gem Locks in the inventory
+33|Drops the specified number of World Locks; converts Diamond Locks if needed
+34|Drops the specified value in Diamond Locks: hundreds are dropped as Blue Gem Locks (/dd 250 = 2 BGL + 50 DL); converts BGL if there are insufficient DL
+35|Enables or disables Auto Access: lock access offers are automatically accepted
+36|Colors doors: accessible doors appear green, inaccessible doors appear red
+37|Opens the Wrench panel: selects the action (Pull, Kick, Ban) applied when left-clicking or right-clicking a player
+38|Permanently saves the current settings
+39|Displays the current World Lock, Diamond Lock and Blue Gem Lock balances and their total
+40|Item finder panel: lists vends selling the item from lowest to highest price, enters the selected world when clicked (optional teleport to vend)
+41|Lists players in the world with their netID
+42|Applies Pull, Kick or Ban to a player in the world using part of their name
+43|Lists items on the ground in the world with their quantities
+44|Assigns a command to any keyboard or mouse button (e.g. Ctrl+Q = /topla, Mouse4 = /win1)
+45|Enables or disables Fast Drop: drops the entire item stack without opening the quantity dialog
+46|Host panel: two player positions (/pos1, /pos2), bets on the ground, collected bets and payout
+47|Saves your current tile as the first or second player's position
+48|Visits both player positions, collects the bets and returns to your starting position
+49|Visits the winner's position and drops the payout after deducting the tax from the collected bets
+50|Sets the Host tax (default 10%; also adjustable from the Host panel)
+51|Log panel: all players' drop/collect logs (/droplog) and recent spin results (/spinlog)
+52|World information: dimensions, lock, lock owner and access status
+53|Calculates the casino payout (default 10% tax; /game 2dl, /game 1bgl 5)
+54|Calculator (/calc 37*95)
+55|Enters the specified world
+56|Returns to the previous world
+57|Leaves and re-enters your current world
+58|Leaves your current world and returns to the world selection screen
+59|Connection status, character position and favorite worlds
+60|Mode
+61|Displays the Reme value in roulette results.
+62|Displays the QQ value in roulette results.
+63|Indicator
+64|Displays latency next to your username.
+65|Reduces the effect of gravity.
+66|Door
+67|Display
+68|Accessible doors appear green, inaccessible doors appear red.
+69|Teleports to the selected tile with Shift + Left Click.
+70|Applies the selected action when clicking players. Type /wrench for settings.
+71|Auto
+72|Access
+73|Automatically accepts access when you are granted access to a lock.
+74|Last
+75|Number
+76|Displays the player's last roulette number to the right of their name.
+77|Drops the entire item stack without opening the quantity dialog.
+78|(Use with caution)
+79|Wrench Mode
+80|On
+81|Off
+82|Left Click
+83|Right Click
+84|Updates
+85|Commands
+86|All commands and descriptions
+87|Feature settings
+88|Wrench settings
+89|Permanently saves the settings
+90|`wBalance: `oNo locks found.
+91|`wBalance: {0} `o- Total: `9{1} WL{2}
+92|`oBalance is not yet available. Try again after logging into the game.
+93|Automatic Pathfinding
+94|to teleport in front of the vend
+95|Latest
+96|updated first
+97|Price:
+98|ascending (cheapest first)
+99|descending (most expensive first)
+100|`4Could not read item data. `oGrowtopia's items.dat file was not found.
+101|`4Vend network is unavailable. `oMake sure you are logged into Zeus.
+102|`4Could not reach the vend network. `oCheck your internet connection and try again.
+103|`oYou are already in the world `w{0}`o. Vend: `w{1}, {2}
+104|`4Cannot reach the vend. `oThere is no clear path to the area around the vend.
+105|`oEnter a world to view the player list.
+106|`w{0} `o(you) `7netID {1}
+107|`w{0} `7netID {1}
+108|{0} - {1} players
+109|There are no other players in the world.
+110|`4Multiple players matched: `w{0}`o. Enter more of the player's name.
+111|`oEnter a world to view items on the ground.
+112|{0} - Items on the Ground
+113|There are no items on the ground in this world.
+114|{0} types, {1} items in total
+115|- locks on the ground: {0}
+116|`oNew shortcut creation canceled.
+117|`4Pos {0} is not set in this world. `oStand at the player's position and type `w/pos{1}`o.
+118|`4Position is unknown. `oEnter a world, move and try again.
+119|`wPos {0} saved: `9{1}, {2}
+120|`7not set
+121|`w{0}, {1} `o- on the ground:
+122|`7no bets
+123|Set Pos 1 here
+124|Set Pos 2 here
+125|Collect bets
+126|Winner: Pos 1
+127|Winner: Pos 2
+128|Reset collected bets
+129|`4Position is unknown.
+130|`wHost: `oBets collected. Total collected: `9{0}
+131|`4No bets collected. `oCollect the bets using `w/topla `ofirst.
+132|Host: Pos {0} won, payout {1} (tax {2}%).
+133|`4Payout failed. `oInsufficient Blue Gem Locks or Diamond Locks.
+134|`4Insufficient balance.
+135|`4Payout failed. `oConverting the lock would exceed 200 World Locks; drop some first.
+136|`oThere is no amount to pay.
+137|`2Dropped:
+138|`o({0} Diamond Locks converted).
+139|Drop / Collect Logs
+140|There are no drop or collect logs yet.
+141|The game does not report who dropped an item; logs marked "estimated" display the player closest to where the item landed.
+142|Recent Spins
+143|There are no spin logs yet.
+144|item {0}
+145|Unknown player
+146|`oEnter a world to view world information.
+147|`w{0} `o- Owner: `w{1}`o - Your access: {2}
+148|`oUnlocked world
+149|`wWorld: `9{0} `o({1}x{2}) `o- Players: `w{3} `o- Lock: {4}
+150|<bet> [tax %]
+151|Casino payout: tax is deducted from the total of both bets (default 10%).
+152|5% tax
+153|`wBet: `9{0} `o- Total: `w{1} `o- Tax ({2}%): `4{3} `o- Winner receives: `2{4}
+154|`2{0} Diamond Locks converted into {1} Blue Gem Lock.
+155|`wWrench Mode: `2ON `o- Left click: `w{0}`o, right click: `w{1}`o. Type `w/wrench`o for settings.
+156|`wWrench Mode: `4OFF `o- Clicking players opens their profile dialog.
+157|Reme: {0} - QQ: {1} - Ping: {2} - Anti Gravity: {3} - Pathfinding: {4} - Door Display: {5} - Wrench: {6} - Auto Access: {7} - Fast Drop: {8}
+158|`wAnti Gravity is already {0}`o.
+159|`wAnti Gravity: `2ON `o- Gravity has been reduced; automatically enabled in every world.
+160|Will take effect when you enter a world.
+161|`wAnti Gravity: `4OFF `o- Gravity has returned to normal.
+162|`wPathfinding is already {0}`o.
+163|`wPathfinding: `2ON `o- Teleport to the selected tile using `wShift + Left Click`o. `4(Risk of Ban)
+164|`wPathfinding: `4OFF `o- Clicking works normally.
+165|<amount>
+166|Drops World Locks (1-200); converts Diamond Locks if needed.
+167|Drops Diamond Locks; hundreds are dropped as Blue Gem Locks.
+168|Dropped:
+169|`4Drop failed. `oEnter a world first.
+170|`oThe previous drop operation has not finished yet.
+171|`oNo locks available to drop.
+172|`2Dropped: {0}`o.
+173|`4Drop failed. `oConverting the lock would exceed 200 World Locks; drop some first.
+174|`4Drop failed. `oConverting the Blue Gem Lock would exceed 200 Diamond Locks; drop some first.
+175|`2Dropped: {0} `o({1}{2} Diamond Locks converted).
+176|`o({0} Blue Gem Locks converted).
+177|`wDoor Display: `2ON `o- Doors are colored when entering a world.
+178|`wDoor Display: `4OFF
+179|`wDoor Display: `4OFF `o- The original appearance of doors has been restored.
+180|`wDoor Display: `2ON `o- No doors found in this world.
+181|`wDoor Display: `2ON `o- Showing `2{0} accessible `o(green), `4{1} inaccessible `o(red) doors.
+182|`wAccount UID: `^{0}
+183|`o- `wBalance: {0}
+184|`o- `wBalance: `oNo locks found
+185|target tile could not be determined
+186|`4Pathfinding failed: {0}.
+187|`2Pathfinding: {0} tiles. {1}
+188|enter a world first
+189|could not read item data
+190|could not read the world map
+191|destination unreachable
+192|`2Pathfinding: 0 tiles. {0}
+193|There are {0} other players in the world.
+194|`4Could not re-enter the world. `oEnter a world first.
+195|`oRelog: leaving and re-entering `w{0}`o...
+196|`4Could not save settings: `osave location is not configured.
+197|`2Your settings have been permanently saved. `oZeus will use these settings at every startup: {0}
+198|`4Could not save settings: `o
+199|`wNew shortcut: `oPress the keyboard or mouse button you want to use in the game window (e.g. `wCtrl+Q`o, `wMouse4`o). Press `wEsc`o to cancel.
+200|`wShortcut removed: `9{0}
+201|`4A maximum of 64 shortcuts can be added.
+202|`2Shortcut saved: `9{0} `o-> `w{1}
+203|`wHost: `oCollected bets have been reset.
+204|`2Settings saved. `o
+205|`2Settings applied. `o
+206|`2ON`o
+207|`4OFF`o
+208|`wConnection: `2{0} `o- World: `w{1} `o- Players: `w{2} `o- Ping: `{3}{4} ms
+209|`wPing Indicator: `2ON `o- Your latency is displayed to the left of your name (Growtopia scale): `2green `obelow 200 ms, `9yellow `o200-299 ms, `8orange `o300-399 ms, `4red `o400 ms and above.
+210|`wPing Indicator: `4OFF `o- Your name has been restored to its original appearance.
+211|`oPosition is not yet known. It will be displayed when you enter a world and move.
+212|`wCharacter position (tile): `o{0}
+213|`oYour favorite worlds list is empty. You can add worlds from the `wSettings `osection of the desktop panel.
+214|`wFavorite worlds ({0}): `o
+215|`4No previous world to return to. `oThe `w/back `ocommand becomes available after moving between worlds.
+216|Enables/disables teleporting, opens the map or selects the target tile.
+217|toggle
+218|doors
+219|`wFast Drop: `2ON `o- The entire item stack is dropped without opening the quantity dialog.
+220|`wFast Drop: `4OFF
+221|`wHost tax: `9{0}%
+222|The Host tax percentage deducted from the winner's payout.
+223|world
+224|<expression>
+225|Calculator: + - * / % and parentheses.
+226|exit
+227|`4Could not exit. `oYou are not in a world.
+228|`oLeaving {0}...
+229|`4dialogtest.txt not found.
+230|`wAuto Access: `2ON `o- Access is automatically accepted when you are granted access to a lock.
+231|`wAuto Access: `4OFF `o- Access offers are accepted manually.
+232|`4No server connection. `oLog into the game first.
+233|`oThe server did not respond to /mods.
+234|`wReme Mode: `2ON `o- The Reme value will be added next to roulette results (example: 23 -> Reme 5).
+235|`wReme Mode: `4OFF `o- The Reme value will not be added to roulette results.
+236|`wQQ Mode: `2ON `o- The QQ value will be added next to roulette results (example: 23 -> QQ 3).
+237|`wQQ Mode: `4OFF `o- The QQ value will not be added to roulette results.
+238|<world>
+239|Enters the specified world.
+240|`4Unknown Zeus command. `oType `w/proxy `oto view all commands.
+241|`4Invalid world name. `oWorld names must contain 1-24 letters or numbers.
+242|`4No server connection. `oLog into the game and enter a world first.
+243|`oWorld transfer requested: `w{0}`o. Waiting for the server response...
+244|`oEnter a world to open the map.
+245|`oSelect the destination for this session using `w/pathfinding X Y`o.
+246|Player joined:
+247|Player left:
+248|Collected: {0} {1}
+249|Returned to the world selection screen.
+250|Host panel: two player positions, bets on the ground, /topla and taxed payouts using /win1 /win2.
+251|All players' drop/collect logs and recent spin results (/droplog, /spinlog).
+252|Commands can be assigned to any keyboard or mouse button.
+253|List of items on the ground and dropping without opening a dialog.
+254|Apply Pull, Kick and Ban using part of a player's name.
+255|Current balance: World Locks, Diamond Locks, Blue Gem Locks and total.
+256|Item search (with rarity), player list and world information.
+257|Casino payout calculation, calculator and world exit.
+258|Instantly applies Pull, Kick or Ban to players with left and right clicks.
+259|Zeus Proxy news is displayed in this panel at every startup.
+260|Console
+261|Live event feed: chat, roulette results, players joining and leaving.
+262|World Locks, Diamond Locks and Blue Gem Locks are dropped instantly.
+263|Accessible doors appear green, inaccessible doors appear red.
+264|Teleport to the selected tile with Shift + Left Click.
+265|Local client connected.
+266|The game client connected to the proxy.
+267|Connection to the remote server established.
+268|Connected to the Growtopia server.
+269|Server connection closed; the game is reconnecting.
+270|Client disconnected.
+271|The game client closed the connection.
+272|Proxy connection established successfully
+273|Successfully logged into Growtopia. Enjoy the game!
+274|Map loaded:
+275|World entered:
+276|item
+277|Zeus Proxy is a utility that runs between the game client and the server. It displays roulette results instantly, provides unlimited camera zoom-out and offers the commands listed below.
+278|Panels
+279|Features
+280|Information and Tools
+281|World
+282|Settings Panel
+283|News
+284|Close
+285|Zeus Settings
+286|Wrench Settings
+287|Thank you for using Zeus Proxy!
+288|`o(last known)
+289|Vend Finder
+290|Enter the name or ID of the item you want to find
+291|Search :
+292|Search
+293|Lists vends from worlds visited by Zeus users; displays records from the last 14 days.
+294|Item not found:
+295|Items
+296|no vend selling this item
+297|{0} vends
+298|No vend selling this item has been recorded yet. The list grows as Zeus users explore worlds.
+299|Page
+300|< Previous
+301|Next >
+302|You
+303|Shortcuts
+304|The assigned command runs when a keyboard or mouse shortcut is pressed while the game window is focused.
+305|No shortcuts yet.
+306|(also works in chat)
+307|Remove
+308|Add new shortcut
+309|Single letters, numbers or the spacebar also trigger commands while typing in chat; using Ctrl or Alt combinations or side mouse buttons (Mouse4, Mouse5) is recommended.
+310|Shortcut
+311|This key also triggers the command while typing in chat.
+312|Command
+313|Example: /topla, /win1, /win2, /daw, /cd 10, /host, /scan
+314|Cancel
+315|Save
+316|Host Panel
+317|Bets are equal.
+318|Bets are unequal: difference {0}.
+319|Collected bets
+320|0 WL
+321|Winner's payout
+322|Tax %
+323|Logs
+324|Player logs from all worlds visited during this session, newest first.
+325|Drop / Collect
+326|collected
+327|dropped
+328|`7(estimated)
+329|`2collected
+330|`4dropped
+331|`2yes
+332|`4no
+333|{0} Blue Gem Lock and
+334|the world
+335|`w{0} `oworld
+336|Language
+337|Language selection
+338|Zeus messages, panels and the console are shown in the selected language.
+339|Enable

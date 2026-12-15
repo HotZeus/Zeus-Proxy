@@ -1,0 +1,339 @@
+1|Der Proxy läuft bereits.
+2|Die IPv4-Adresse des Servers konnte nicht gefunden werden.
+3|Der Zielserver verweist auf den lokalen Proxy-Port.
+4|Warte auf Client
+5|Die Servererkennungsantwort erzeugt eine lokale Verbindungsschleife.
+6|Verbindung zum Server wird hergestellt
+7|Die Verbindungswarteschlange ist voll; der Client muss sich erneut verbinden.
+8|Der entfernte Server hat die Verbindung geschlossen.
+9|Die Serverweiterleitung erzeugt eine Verbindungsschleife.
+10|`2Zugriff automatisch akzeptiert. `o
+11|`4Server voll. `oZeus versucht es erneut `w({0}/{1})`o...
+12|`4Der Server ist weiterhin voll. `oDie Verbindungsversuche wurden beendet; bitte melden Sie sich später erneut an.
+13|Abgelegt: {0} {1}
+14|`2Proxy-Verbindung erfolgreich hergestellt! `wZeus Proxy v{0} `oist aktiv und einsatzbereit.
+15|`oGeben Sie `w/proxy`o für Befehle und Informationen oder `w/options `ofür Funktionseinstellungen ein.
+16|Zeitüberschreitung beim Serverwechsel; die lokale Verbindung wurde erneut vorbereitet.
+17|Der Server war innerhalb von 10 Sekunden nicht erreichbar. Überprüfen Sie die Adresse, den Port und den ENet-Modus.
+18|`9Verwendung: `w{0}{1} `o- {2}
+19|`9Beispiel:
+20|`w/me-Modus: `2AN `o- Ihre Nachrichten werden mit /me gesendet. Geben Sie zum Deaktivieren erneut `w/me `oein.
+21|`w/me-Modus: `4AUS
+22|Roulette: {0} hat {1} gedreht
+23|Zeigt Proxy-Informationen und die Befehlsliste an
+24|Zeigt Nachrichten und Neuigkeiten zu Zeus Proxy an
+25|Öffnet das Panel für Funktionseinstellungen
+26|Aktiviert oder deaktiviert den Reme-Modus
+27|Aktiviert oder deaktiviert den QQ-Modus
+28|Aktiviert oder deaktiviert die Ping-Anzeige
+29|Aktiviert oder deaktiviert Anti Gravity
+30|Aktiviert oder deaktiviert die Teleportation zum ausgewählten Feld mit Shift + Linksklick. /pathfinding map öffnet die Karte, /pathfinding X Y wählt das Zielfeld aus.
+31|(Ban-Risiko)
+32|Legt alle World Lock, Diamond Lock und Blue Gem Lock aus dem Inventar ab
+33|Legt die angegebene Anzahl an World Lock ab; wechselt bei Bedarf Diamond Lock
+34|Legt den angegebenen Wert in Diamond Lock ab: Je 100 DL werden als Blue Gem Lock abgelegt (/dd 250 = 2 BGL + 50 DL); wechselt BGL, wenn nicht genügend DL vorhanden sind
+35|Aktiviert oder deaktiviert den automatischen Zugriff: Zugriffsangebote für Locks werden automatisch akzeptiert
+36|Färbt Türen ein: Zugängliche Türen erscheinen grün, unzugängliche Türen rot
+37|Öffnet das Wrench-Panel: Legt die Aktion (Pull, Kick, Ban) für Links- oder Rechtsklicks auf Spieler fest
+38|Speichert die aktuellen Einstellungen dauerhaft
+39|Zeigt den aktuellen Bestand an World Lock, Diamond Lock und Blue Gem Lock sowie den Gesamtwert an
+40|Gegenstandssuche: Listet vend, die den Gegenstand verkaufen, nach aufsteigendem Preis auf, betritt beim Anklicken die jeweilige Welt (optionale Teleportation zum vend)
+41|Listet die Spieler der Welt mit ihrer netID auf
+42|Führt Pull, Kick oder Ban bei einem Spieler der Welt anhand eines Teils seines Namens aus
+43|Listet Gegenstände auf dem Boden der Welt mit ihren Mengen auf
+44|Weist einer beliebigen Tastaturtaste oder Maustaste einen Befehl zu (z. B. Ctrl+Q = /topla, Mouse4 = /win1)
+45|Aktiviert oder deaktiviert Fast Drop: Legt den gesamten Gegenstandsstapel ab, ohne das Mengenfenster zu öffnen
+46|Host-Panel: Positionen zweier Spieler (/pos1, /pos2), Einsätze auf dem Boden, eingesammelte Einsätze und Auszahlung
+47|Speichert Ihr aktuelles Feld als Position des ersten oder zweiten Spielers
+48|Begibt sich zu beiden Spielerpositionen, sammelt die Einsätze ein und kehrt zur Ausgangsposition zurück
+49|Begibt sich zur Position des Gewinners und legt die Auszahlung nach Abzug der Gebühr von den eingesammelten Einsätzen ab
+50|Legt die Host-Gebühr fest (standardmäßig 10%; auch im Host-Panel änderbar)
+51|Protokoll-Panel: drop/collect-Protokolle aller Spieler (/droplog) und letzte spin-Ergebnisse (/spinlog)
+52|Weltinformationen: Abmessungen, Lock, Lock-Besitzer und Zugriffsstatus
+53|Berechnet die Casino-Auszahlung (standardmäßig 10% Gebühr; /game 2dl, /game 1bgl 5)
+54|Taschenrechner (/calc 37*95)
+55|Betritt die angegebene Welt
+56|Kehrt zur vorherigen Welt zurück
+57|Verlässt die aktuelle Welt und betritt sie erneut
+58|Verlässt die aktuelle Welt und kehrt zur Weltauswahl zurück
+59|Verbindungsstatus, Charakterposition und Favoritenwelten
+60|Modus
+61|Zeigt den Reme-Wert in den Roulette-Ergebnissen an.
+62|Zeigt den QQ-Wert in den Roulette-Ergebnissen an.
+63|Anzeige
+64|Zeigt die Latenz neben Ihrem Benutzernamen an.
+65|Verringert die Wirkung der Schwerkraft.
+66|Tür
+67|Anzeige
+68|Zugängliche Türen erscheinen grün, unzugängliche Türen rot.
+69|Teleportiert mit Shift + Linksklick zum ausgewählten Feld.
+70|Führt beim Anklicken eines Spielers die ausgewählte Aktion aus. Geben Sie /wrench für die Einstellungen ein.
+71|Auto
+72|Zugriff
+73|Akzeptiert den Zugriff automatisch, wenn Ihnen Zugriff auf einen Lock gewährt wird.
+74|Letzte
+75|Zahl
+76|Zeigt die letzte Roulette-Zahl eines Spielers rechts neben seinem Namen an.
+77|Legt den gesamten Gegenstandsstapel ab, ohne das Mengenfenster zu öffnen.
+78|(Mit Vorsicht verwenden)
+79|Wrench-Modus
+80|An
+81|Aus
+82|Linksklick
+83|Rechtsklick
+84|Neuigkeiten
+85|Befehle
+86|Alle Befehle und Beschreibungen
+87|Funktionseinstellungen
+88|Wrench-Einstellungen
+89|Speichert die Einstellungen dauerhaft
+90|`wBestand: `oKeine Locks vorhanden.
+91|`wBestand: {0} `o- Gesamtwert: `9{1} WL{2}
+92|`oDer Bestand ist noch unbekannt. Versuchen Sie es nach der Anmeldung im Spiel erneut.
+93|Automatisches Pathfinding
+94|zur Teleportation vor den vend
+95|Zuletzt
+96|aktualisierte zuerst
+97|Preis:
+98|aufsteigend (günstigste zuerst)
+99|absteigend (teuerste zuerst)
+100|`4Gegenstandsdaten konnten nicht gelesen werden. `oDie Datei items.dat von Growtopia wurde nicht gefunden.
+101|`4Das vend-Netzwerk ist nicht verfügbar. `oStellen Sie sicher, dass Sie bei Zeus angemeldet sind.
+102|`4Das vend-Netzwerk ist nicht erreichbar. `oÜberprüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.
+103|`oSie befinden sich bereits in der Welt `w{0}`o. Vend: `w{1}, {2}
+104|`4Der vend ist nicht erreichbar. `oEs gibt keinen freien Weg in die Umgebung des vend.
+105|`oBetreten Sie eine Welt, um die Spielerliste anzuzeigen.
+106|`w{0} `o(Sie) `7netID {1}
+107|`w{0} `7netID {1}
+108|{0} - {1} Spieler
+109|Es befinden sich keine anderen Spieler in der Welt.
+110|`4Mehrere passende Spieler gefunden: `w{0}`o. Geben Sie einen größeren Teil des Spielernamens ein.
+111|`oBetreten Sie eine Welt, um Gegenstände auf dem Boden anzuzeigen.
+112|{0} - Gegenstände auf dem Boden
+113|In dieser Welt liegen keine Gegenstände auf dem Boden.
+114|{0} Arten, insgesamt {1} Stück
+115|- Locks auf dem Boden: {0}
+116|`oDas Erstellen der neuen Tastenkombination wurde abgebrochen.
+117|`4Pos {0} wurde in dieser Welt noch nicht festgelegt. `oStellen Sie sich an die Position des Spielers und geben Sie `w/pos{1} `oein.
+118|`4Position unbekannt. `oBetreten Sie eine Welt, bewegen Sie sich und versuchen Sie es erneut.
+119|`wPos {0} gespeichert: `9{1}, {2}
+120|`7nicht festgelegt
+121|`w{0}, {1} `o- auf dem Boden:
+122|`7keine Einsätze
+123|Pos 1 hier festlegen
+124|Pos 2 hier festlegen
+125|Einsätze einsammeln
+126|Gewinner: Pos 1
+127|Gewinner: Pos 2
+128|Eingesammelte Einsätze zurücksetzen
+129|`4Position unbekannt.
+130|`wHost: `oEinsätze eingesammelt. Gesamtbetrag: `9{0}
+131|`4Keine eingesammelten Einsätze vorhanden. `oSammeln Sie die Einsätze zuerst mit `w/topla `oein.
+132|Host: Pos {0} hat gewonnen, Auszahlung {1} (Gebühr {2}%).
+133|`4Auszahlung fehlgeschlagen. `oNicht genügend Blue Gem Lock oder Diamond Lock vorhanden.
+134|`4Unzureichender Bestand.
+135|`4Auszahlung fehlgeschlagen. `oBeim Wechseln des Locks würde die Anzahl an World Lock 200 überschreiten; legen Sie zuerst einige ab.
+136|`oEs gibt keinen auszuzahlenden Betrag.
+137|`2Abgelegt:
+138|`o({0} Diamond Lock gewechselt).
+139|Drop / Collect-Protokolle
+140|Es sind noch keine drop- oder collect-Protokolle vorhanden.
+141|Das Spiel meldet nicht, wer einen Gegenstand abgelegt hat; als "geschätzt" markierte Einträge zeigen den Spieler an, der dem Ablageort am nächsten war.
+142|Letzte Spins
+143|Es sind noch keine spin-Protokolle vorhanden.
+144|Gegenstand {0}
+145|Unbekannter Spieler
+146|`oBetreten Sie eine Welt, um die Weltinformationen anzuzeigen.
+147|`w{0} `o- Besitzer: `w{1}`o - Ihr Zugriff: {2}
+148|`oWelt ohne Lock
+149|`wWelt: `9{0} `o({1}x{2}) `o- Spieler: `w{3} `o- Lock: {4}
+150|<Einsatz> [Gebühr %]
+151|Casino-Auszahlung: Die Gebühr wird von der Summe beider Einsätze abgezogen (standardmäßig 10%).
+152|5% Gebühr
+153|`wEinsatz: `9{0} `o- Gesamtbetrag: `w{1} `o- Gebühr ({2}%): `4{3} `o- Für den Gewinner: `2{4}
+154|`2{0} Diamond Lock wurden in {1} Blue Gem Lock umgewandelt.
+155|`wWrench-Modus: `2AN `o- Linksklick: `w{0}`o, Rechtsklick: `w{1}`o. Geben Sie für die Einstellungen `w/wrench`o ein.
+156|`wWrench-Modus: `4AUS `o- Beim Anklicken eines Spielers wird dessen Profilfenster geöffnet.
+157|Reme: {0} - QQ: {1} - Ping: {2} - Anti Gravity: {3} - Pathfinding: {4} - Türanzeige: {5} - Wrench: {6} - Automatischer Zugriff: {7} - Fast Drop: {8}
+158|`wAnti Gravity ist bereits {0}`o.
+159|`wAnti Gravity: `2AN `o- Die Schwerkraft wurde reduziert; wird in jeder Welt automatisch aktiviert.
+160|Wird aktiviert, sobald Sie eine Welt betreten.
+161|`wAnti Gravity: `4AUS `o- Die Schwerkraft ist wieder normal.
+162|`wPathfinding ist bereits {0}`o.
+163|`wPathfinding: `2AN `o- Verwenden Sie `wShift + Linksklick `ofür die Teleportation zum ausgewählten Feld. `4(Ban-Risiko)
+164|`wPathfinding: `4AUS `o- Klicks funktionieren wieder normal.
+165|<Menge>
+166|Legt World Lock ab (1-200); wechselt bei Bedarf Diamond Lock.
+167|Legt Diamond Lock ab; je 100 DL werden als Blue Gem Lock abgelegt.
+168|Abgelegt:
+169|`4Ablegen fehlgeschlagen. `oBetreten Sie zuerst eine Welt.
+170|`oDer vorherige Ablagevorgang ist noch nicht abgeschlossen.
+171|`oKeine Locks zum Ablegen vorhanden.
+172|`2Abgelegt: {0}`o.
+173|`4Ablegen fehlgeschlagen. `oBeim Wechseln des Locks würde die Anzahl an World Lock 200 überschreiten; legen Sie zuerst einige ab.
+174|`4Ablegen fehlgeschlagen. `oBeim Wechseln des Blue Gem Lock würde die Anzahl an Diamond Lock 200 überschreiten; legen Sie zuerst einige ab.
+175|`2Abgelegt: {0} `o({1}{2} Diamond Lock gewechselt).
+176|`o({0} Blue Gem Lock gewechselt).
+177|`wTüranzeige: `2AN `o- Türen werden beim Betreten einer Welt eingefärbt.
+178|`wTüranzeige: `4AUS
+179|`wTüranzeige: `4AUS `o- Das ursprüngliche Aussehen der Türen wurde wiederhergestellt.
+180|`wTüranzeige: `2AN `o- In dieser Welt sind keine Türen vorhanden.
+181|`wTüranzeige: `2AN `o- Zeigt `2{0} zugängliche `o(grün), `4{1} unzugängliche `o(rot) Türen an.
+182|`wKonto-UID: `^{0}
+183|`o- `wBestand: {0}
+184|`o- `wBestand: `oKeine Locks vorhanden
+185|Zielfeld konnte nicht ermittelt werden
+186|`4Pathfinding fehlgeschlagen: {0}.
+187|`2Pathfinding: {0} Felder. {1}
+188|betreten Sie zuerst eine Welt
+189|Gegenstandsdaten konnten nicht gelesen werden
+190|Weltkarte konnte nicht gelesen werden
+191|Ziel nicht erreichbar
+192|`2Pathfinding: 0 Felder. {0}
+193|Es befinden sich {0} weitere Spieler in der Welt.
+194|`4Relog fehlgeschlagen. `oBetreten Sie zuerst eine Welt.
+195|`oRelog: `w{0} `owird verlassen und erneut betreten...
+196|`4Einstellungen konnten nicht gespeichert werden: `oSpeicherort nicht festgelegt.
+197|`2Ihre Einstellungen wurden dauerhaft gespeichert. `oZeus verwendet diese Einstellungen bei jedem Start: {0}
+198|`4Einstellungen konnten nicht gespeichert werden: `o
+199|`wNeue Tastenkombination: `oDrücken Sie im Spielfenster die gewünschte Tastatur- oder Maustaste (z. B. `wCtrl+Q`o, `wMouse4`o). Drücken Sie zum Abbrechen `wEsc`o.
+200|`wTastenkombination entfernt: `9{0}
+201|`4Es können maximal 64 Tastenkombinationen hinzugefügt werden.
+202|`2Tastenkombination gespeichert: `9{0} `o-> `w{1}
+203|`wHost: `oDie eingesammelten Einsätze wurden zurückgesetzt.
+204|`2Einstellungen gespeichert. `o
+205|`2Einstellungen angewendet. `o
+206|`2AN`o
+207|`4AUS`o
+208|`wVerbindung: `2{0} `o- Welt: `w{1} `o- Spieler: `w{2} `o- Ping: `{3}{4} ms
+209|`wPing-Anzeige: `2AN `o- Ihre Latenz wird links neben Ihrem Namen angezeigt (Growtopia-Skala): `2grün `ounter 200 ms, `9gelb `o200-299 ms, `8orange `o300-399 ms, `4rot `o400 ms und höher.
+210|`wPing-Anzeige: `4AUS `o- Das ursprüngliche Aussehen Ihres Namens wurde wiederhergestellt.
+211|`oDie Position ist noch unbekannt. Sie wird angezeigt, sobald Sie eine Welt betreten und sich bewegen.
+212|`wCharakterposition (Feld): `o{0}
+213|`oIhre Liste der Favoritenwelten ist noch leer. Sie können Welten im Bereich `wEinstellungen `odes Desktop-Panels hinzufügen.
+214|`wFavoritenwelten ({0}): `o
+215|`4Keine vorherige Welt vorhanden. `oNach einem Weltwechsel kann `w/back `overwendet werden.
+216|Aktiviert/deaktiviert die Teleportation, öffnet die Karte oder wählt das Zielfeld aus.
+217|an/aus
+218|Türen
+219|`wFast Drop: `2AN `o- Der gesamte Gegenstandsstapel wird abgelegt, ohne das Mengenfenster zu öffnen.
+220|`wFast Drop: `4AUS
+221|`wHost-Gebühr: `9{0}%
+222|Prozentsatz der Host-Gebühr, die von der Auszahlung des Gewinners abgezogen wird.
+223|Welt
+224|<Ausdruck>
+225|Taschenrechner: + - * / % und Klammern.
+226|verlassen
+227|`4Verlassen fehlgeschlagen. `oSie befinden sich nicht in einer Welt.
+228|`oVerlasse {0}...
+229|`4dialogtest.txt wurde nicht gefunden.
+230|`wAutomatischer Zugriff: `2AN `o- Der Zugriff wird automatisch akzeptiert, wenn Ihnen Zugriff auf einen Lock gewährt wird.
+231|`wAutomatischer Zugriff: `4AUS `o- Zugriffsangebote werden manuell akzeptiert.
+232|`4Keine Serververbindung. `oMelden Sie sich zuerst im Spiel an.
+233|`oDer Server hat auf /mods nicht geantwortet.
+234|`wReme-Modus: `2AN `o- Der Reme-Wert wird neben den Roulette-Ergebnissen angezeigt (Beispiel: 23 -> Reme 5).
+235|`wReme-Modus: `4AUS `o- Der Reme-Wert wird nicht mehr bei den Roulette-Ergebnissen angezeigt.
+236|`wQQ-Modus: `2AN `o- Der QQ-Wert wird neben den Roulette-Ergebnissen angezeigt (Beispiel: 23 -> QQ 3).
+237|`wQQ-Modus: `4AUS `o- Der QQ-Wert wird nicht mehr bei den Roulette-Ergebnissen angezeigt.
+238|<Welt>
+239|Betritt die angegebene Welt.
+240|`4Unbekannter Zeus-Befehl. `oGeben Sie `w/proxy `oein, um alle Befehle anzuzeigen.
+241|`4Ungültiger Weltname. `oDer Weltname muss aus 1-24 Buchstaben oder Ziffern bestehen.
+242|`4Keine Serververbindung. `oMelden Sie sich zuerst im Spiel an und betreten Sie eine Welt.
+243|`oWeltwechsel angefordert: `w{0}`o. Warte auf Serverantwort...
+244|`oBetreten Sie eine Welt, um die Karte zu öffnen.
+245|`oWählen Sie das Ziel für diese Sitzung mit `w/pathfinding X Y `oaus.
+246|Spieler beigetreten:
+247|Spieler gegangen:
+248|Eingesammelt: {0} {1}
+249|Zur Weltauswahl zurückgekehrt.
+250|Host-Panel: Positionen zweier Spieler, Einsätze auf dem Boden, /topla und Auszahlungen nach Gebührenabzug mit /win1 /win2.
+251|drop/collect-Protokolle aller Spieler und letzte spin-Ergebnisse (/droplog, /spinlog).
+252|Befehle können beliebigen Tastatur- und Maustasten zugewiesen werden.
+253|Liste der Gegenstände auf dem Boden und Ablegen ohne Öffnen eines Fensters.
+254|Pull, Kick und Ban anhand eines Teils des Spielernamens.
+255|Aktueller Bestand: World Lock, Diamond Lock, Blue Gem Lock und Gesamtwert.
+256|Gegenstandssuche (mit Seltenheitswert), Spielerliste und Weltinformationen.
+257|Berechnung der Casino-Auszahlung, Taschenrechner und Verlassen der Welt.
+258|Führt Pull, Kick oder Ban bei Spielern sofort per Links- oder Rechtsklick aus.
+259|Nachrichten zu Zeus Proxy werden bei jedem Start in diesem Panel angezeigt.
+260|Konsole
+261|Live-Ereignisse: Chat, Roulette-Ergebnisse, beitretende und gehende Spieler.
+262|World Lock, Diamond Lock und Blue Gem Lock werden sofort abgelegt.
+263|Zugängliche Türen erscheinen grün, unzugängliche Türen rot.
+264|Teleportation zum ausgewählten Feld mit Shift + Linksklick.
+265|Lokaler Client verbunden.
+266|Der Spielclient hat sich mit dem Proxy verbunden.
+267|Verbindung zum entfernten Server hergestellt.
+268|Mit dem Growtopia-Server verbunden.
+269|Die Serververbindung wurde geschlossen; das Spiel verbindet sich erneut.
+270|Client getrennt.
+271|Der Spielclient hat die Verbindung geschlossen.
+272|Proxy-Verbindung erfolgreich hergestellt
+273|Erfolgreich bei Growtopia angemeldet. Viel Spaß beim Spielen!
+274|Karte geladen:
+275|Welt betreten:
+276|Gegenstand
+277|Zeus Proxy ist eine Hilfssoftware, die zwischen dem Spielclient und dem Server arbeitet. Sie zeigt Roulette-Ergebnisse sofort an, ermöglicht unbegrenztes Herauszoomen der Kamera und bietet die unten aufgeführten Befehle.
+278|Panels
+279|Funktionen
+280|Informationen und Werkzeuge
+281|Welt
+282|Einstellungen
+283|Nachrichten
+284|Schließen
+285|Zeus-Einstellungen
+286|Wrench-Einstellungen
+287|Vielen Dank, dass Sie Zeus Proxy verwenden!
+288|`o(zuletzt bekannt)
+289|Vend-Suche
+290|Geben Sie den Namen oder die ID des gesuchten Gegenstands ein
+291|Suchen :
+292|Suchen
+293|vend aus Welten, die von Zeus-Nutzern besucht wurden, werden aufgelistet; angezeigt werden die Einträge der letzten 14 Tage.
+294|Gegenstand nicht gefunden:
+295|Gegenstände
+296|kein vend verkauft diesen Gegenstand
+297|{0} vend
+298|Es ist noch kein vend registriert, der diesen Gegenstand verkauft. Die Liste wächst, wenn Zeus-Nutzer weitere Welten erkunden.
+299|Seite
+300|< Zurück
+301|Weiter >
+302|Sie
+303|Tastenkombinationen
+304|Der zugewiesene Befehl wird ausgeführt, wenn bei aktivem Spielfenster die entsprechende Tastatur- oder Maustaste gedrückt wird.
+305|Noch keine Tastenkombinationen vorhanden.
+306|(funktioniert auch im Chat)
+307|Entfernen
+308|Neue Tastenkombination hinzufügen
+309|Einzelne Buchstaben-, Ziffern- oder Leertasten lösen Befehle auch beim Schreiben im Chat aus; empfohlen werden Kombinationen mit Ctrl oder Alt oder seitliche Maustasten (Mouse4, Mouse5).
+310|Tastenkombination
+311|Diese Taste führt den Befehl auch beim Schreiben im Chat aus.
+312|Befehl
+313|Beispiel: /topla, /win1, /win2, /daw, /cd 10, /host, /scan
+314|Abbrechen
+315|Speichern
+316|Host-Panel
+317|Die Einsätze sind gleich hoch.
+318|Die Einsätze sind unterschiedlich hoch: Differenz {0}.
+319|Eingesammelte Einsätze
+320|0 WL
+321|Auszahlung an den Gewinner
+322|Gebühr %
+323|Protokolle
+324|Spielerprotokolle aus allen während dieser Sitzung besuchten Welten, neueste zuerst.
+325|Drop / Collect
+326|eingesammelt
+327|abgelegt
+328|`7(geschätzt)
+329|`2eingesammelt
+330|`4abgelegt
+331|`2vorhanden
+332|`4nicht vorhanden
+333|{0} Blue Gem Lock und
+334|die Welt
+335|die Welt `w{0}`o
+336|Sprache
+337|Sprachauswahl
+338|Zeus-Nachrichten, Panels und die Konsole werden in der ausgewählten Sprache angezeigt.
+339|Aktivieren

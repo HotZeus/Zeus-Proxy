@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>ZeusProxy</AssemblyName>
+    <Version>0.3.73</Version>
+    <ApplicationIcon>Assets\zeus.ico</ApplicationIcon>
+    <PlatformTarget>x64</PlatformTarget>
+    <!-- One exe to hand out: native ENet library and content files travel inside it. -->
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <!-- Code compiled ahead of time: nothing is compiled at the moment the game logs in or enters a
+         world (that first-use compiling froze the relay for a moment). -->
+    <PublishReadyToRun>true</PublishReadyToRun>
+    <!-- No re-compiling while running: .NET used to re-compile the hot relay loop a few seconds after
+         start, on the loop's own thread, which held every packet for ~60 ms. -->
+    <TieredCompilation>false</TieredCompilation>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Zeus.Core/Zeus.Core.csproj" />
+    <EmbeddedResource Include="Assets\banner_bg.png" LogicalName="Zeus.Desktop.banner_bg.png" />
+    <Content Include="../../build/native/Release/zeus_native.dll" Link="zeus_native.dll" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../scripts/Hosts.ps1" Link="Hosts.ps1" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="../../third_party/enet/LICENSE" Link="ENet-LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

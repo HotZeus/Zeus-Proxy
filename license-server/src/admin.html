@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Zeus Lisans Yönetimi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0e14; --surface: #121722; --surface-2: #181e2b; --raised: #1e2533;
+    --line: #262e3d; --line-strong: #323b4d;
+    --text: #e9edf5; --muted: #8a94a8; --faint: #5d677b;
+    --gold: #f4c74f; --gold-ink: #1a1405; --gold-soft: rgba(244,199,79,.12);
+    --green: #4ed3a3; --green-soft: rgba(78,211,163,.12);
+    --red: #f16f79; --red-soft: rgba(241,111,121,.12);
+    --blue: #7aa2ff; --blue-soft: rgba(122,162,255,.12);
+    --radius: 14px; --shadow: 0 20px 60px rgba(0,0,0,.45);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--text); }
+  body { font: 15px/1.5 Inter, "Segoe UI", system-ui, sans-serif; -webkit-font-smoothing: antialiased; min-height: 100vh; }
+  button, input { font: inherit; color: inherit; }
+  .mono { font-family: "JetBrains Mono", Consolas, monospace; letter-spacing: .02em; }
+  [hidden] { display: none !important; }
+
+  /* ---------- sign-in ---------- */
+  .gate { min-height: 100vh; display: grid; place-items: center; padding: 24px 16px;
+    background: radial-gradient(1000px 500px at 50% -10%, rgba(244,199,79,.10), transparent 60%), var(--bg); }
+  .gate-card { width: 100%; max-width: 400px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 36px 32px 30px; box-shadow: var(--shadow); }
+  .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 26px; }
+  .brand-mark { width: 40px; height: 40px; border-radius: 11px; background: var(--gold); color: var(--gold-ink); display: grid; place-items: center; font-weight: 800; font-size: 20px; }
+  .brand-name { font-weight: 700; font-size: 18px; letter-spacing: .08em; }
+  .brand-sub { color: var(--muted); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+  .gate h1 { font-size: 22px; margin: 0 0 6px; }
+  .gate p { color: var(--muted); margin: 0 0 22px; font-size: 14px; }
+  label.field { display: block; font-size: 13px; color: var(--muted); margin-bottom: 7px; font-weight: 500; }
+  .input { width: 100%; background: var(--bg); border: 1px solid var(--line-strong); border-radius: 10px; padding: 11px 13px; outline: none; transition: border-color .15s, box-shadow .15s; }
+  .input:focus { border-color: var(--gold); box-shadow: 0 0 0 3px var(--gold-soft); }
+  .input::placeholder { color: var(--faint); }
+  .error-text { color: var(--red); font-size: 13px; min-height: 20px; margin-top: 8px; }
+
+  /* ---------- buttons ---------- */
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid transparent; border-radius: 10px; padding: 10px 16px; font-weight: 600; cursor: pointer; transition: background .15s, border-color .15s, transform .05s; white-space: nowrap; }
+  .btn:active { transform: translateY(1px); }
+  .btn:disabled { opacity: .55; cursor: default; }
+  .btn-primary { background: var(--gold); color: var(--gold-ink); }
+  .btn-primary:hover:not(:disabled) { background: #ffd566; }
+  .btn-ghost { background: transparent; border-color: var(--line-strong); color: var(--text); }
+  .btn-ghost:hover:not(:disabled) { background: var(--raised); }
+  .btn-danger { background: var(--red); color: #2a0b0e; }
+  .btn-danger:hover:not(:disabled) { background: #ff8a93; }
+  .btn-block { width: 100%; padding: 12px 16px; }
+  .btn-sm { padding: 6px 11px; font-size: 13px; border-radius: 8px; }
+  .icon-btn { width: 34px; height: 34px; border-radius: 9px; border: 1px solid transparent; background: transparent; color: var(--muted); cursor: pointer; display: inline-grid; place-items: center; }
+  .icon-btn:hover { background: var(--raised); color: var(--text); border-color: var(--line); }
+  svg { width: 17px; height: 17px; flex: none; }
+
+  /* ---------- app shell ---------- */
+  .topbar { position: sticky; top: 0; z-index: 5; background: rgba(11,14,20,.85); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  .topbar-inner { max-width: 1160px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .topbar .brand { margin: 0; }
+  main { max-width: 1160px; margin: 0 auto; padding: 28px 24px 64px; }
+  .page-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 22px; flex-wrap: wrap; }
+  .page-head h1 { margin: 0 0 4px; font-size: 26px; letter-spacing: -.01em; }
+  .page-head p { margin: 0; color: var(--muted); max-width: 640px; }
+
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 22px; }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; cursor: pointer; text-align: left; transition: border-color .15s, background .15s; }
+  .stat:hover { border-color: var(--line-strong); }
+  .stat.selected { border-color: var(--gold); background: linear-gradient(0deg, var(--gold-soft), var(--gold-soft)), var(--surface); }
+  .stat-label { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; font-weight: 500; }
+  .stat-value { font-size: 28px; font-weight: 700; margin-top: 6px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 16px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .search { position: relative; flex: 1 1 260px; max-width: 360px; }
+  .search svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--faint); }
+  .search .input { padding-left: 38px; }
+  .toolbar-note { color: var(--muted); font-size: 13px; }
+
+  table { width: 100%; border-collapse: collapse; }
+  th { text-align: left; font-size: 12px; font-weight: 600; color: var(--faint); text-transform: uppercase; letter-spacing: .06em; padding: 11px 16px; background: var(--surface-2); border-bottom: 1px solid var(--line); }
+  td { padding: 14px 16px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  tr:last-child td { border-bottom: 0; }
+  tbody tr:hover td { background: rgba(255,255,255,.015); }
+  .code-cell { display: flex; align-items: center; gap: 6px; }
+  .code-text { font-size: 14px; }
+  .sub { color: var(--muted); font-size: 13px; }
+  .faint { color: var(--faint); }
+  .badge { display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+  .badge.free { background: var(--gold-soft); color: var(--gold); }
+  .badge.active { background: var(--green-soft); color: var(--green); }
+  .badge.revoked { background: var(--red-soft); color: var(--red); }
+  .badge .dot { background: currentColor; }
+  .user { font-weight: 600; }
+  .row-actions { display: flex; justify-content: flex-end; }
+  .empty { padding: 56px 24px; text-align: center; color: var(--muted); }
+  .empty h3 { color: var(--text); margin: 12px 0 6px; font-size: 17px; }
+  .empty-icon { width: 52px; height: 52px; border-radius: 14px; background: var(--surface-2); border: 1px solid var(--line); display: inline-grid; place-items: center; color: var(--gold); }
+  .empty-icon svg { width: 24px; height: 24px; }
+
+  .legend { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; margin-top: 22px; }
+  .legend-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; }
+  .legend-item h4 { margin: 10px 0 4px; font-size: 14px; }
+  .legend-item p { margin: 0; color: var(--muted); font-size: 13.5px; }
+
+  /* ---------- menu ---------- */
+  .menu { position: fixed; z-index: 30; min-width: 250px; background: var(--raised); border: 1px solid var(--line-strong); border-radius: 12px; padding: 6px; box-shadow: var(--shadow); }
+  .menu button { width: 100%; display: flex; gap: 11px; align-items: flex-start; background: none; border: 0; padding: 9px 10px; border-radius: 8px; cursor: pointer; text-align: left; }
+  .menu button:hover { background: rgba(255,255,255,.05); }
+  .menu .m-title { font-weight: 600; font-size: 14px; }
+  .menu .m-desc { color: var(--muted); font-size: 12.5px; line-height: 1.35; }
+  .menu .danger .m-title, .menu .danger svg { color: var(--red); }
+  .menu hr { border: 0; border-top: 1px solid var(--line); margin: 5px 4px; }
+
+  /* ---------- dialog ---------- */
+  .backdrop { position: fixed; inset: 0; z-index: 40; background: rgba(4,6,10,.7); backdrop-filter: blur(3px); display: grid; place-items: center; padding: 16px; }
+  .dialog { width: 100%; max-width: 460px; background: var(--surface); border: 1px solid var(--line-strong); border-radius: 18px; box-shadow: var(--shadow); padding: 26px; }
+  .dialog h2 { margin: 0 0 6px; font-size: 19px; }
+  .dialog > p { margin: 0 0 18px; color: var(--muted); font-size: 14px; }
+  .dialog-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 22px; }
+  .stepper { display: flex; align-items: center; border: 1px solid var(--line-strong); border-radius: 10px; overflow: hidden; width: max-content; }
+  .stepper button { width: 40px; height: 42px; background: var(--bg); border: 0; cursor: pointer; font-size: 18px; color: var(--muted); }
+  .stepper button:hover { color: var(--text); background: var(--raised); }
+  .stepper input { width: 56px; height: 42px; text-align: center; background: var(--bg); border: 0; border-left: 1px solid var(--line-strong); border-right: 1px solid var(--line-strong); outline: none; font-weight: 600; }
+  .form-row { margin-bottom: 16px; }
+  .hint { color: var(--faint); font-size: 12.5px; margin-top: 6px; }
+  .codes-out { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; max-height: 260px; overflow: auto; }
+  .code-line { display: flex; align-items: center; justify-content: space-between; padding: 9px 8px 9px 14px; border-bottom: 1px solid var(--line); }
+  .code-line:last-child { border-bottom: 0; }
+  .success-head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+  .success-icon { width: 40px; height: 40px; border-radius: 12px; background: var(--green-soft); color: var(--green); display: grid; place-items: center; }
+  .callout { display: flex; gap: 10px; background: var(--blue-soft); color: #c8d6ff; border-radius: 10px; padding: 11px 13px; font-size: 13.5px; margin-top: 14px; }
+  .callout svg { color: var(--blue); margin-top: 2px; }
+  .callout.warn { background: var(--red-soft); color: #ffd0d4; }
+  .callout.warn svg { color: var(--red); }
+
+  /* ---------- toast ---------- */
+  .toasts { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); z-index: 50; display: grid; gap: 8px; }
+  .toast { background: var(--raised); border: 1px solid var(--line-strong); padding: 10px 16px; border-radius: 10px; box-shadow: var(--shadow); font-size: 14px; display: flex; gap: 9px; align-items: center; animation: rise .18s ease-out; }
+  .toast svg { color: var(--green); }
+  .toast.bad svg { color: var(--red); }
+  @keyframes rise { from { opacity: 0; transform: translateY(8px); } }
+
+  /* ---------- small screens: rows become cards ---------- */
+  @media (max-width: 860px) {
+    .stats { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .legend { grid-template-columns: 1fr; }
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { padding: 14px 16px; border-bottom: 1px solid var(--line); position: relative; }
+    td { border: 0; padding: 3px 0; }
+    td[data-label]::before { content: attr(data-label); display: block; color: var(--faint); font-size: 11.5px; text-transform: uppercase; letter-spacing: .06em; margin-top: 6px; }
+    td.actions-cell { position: absolute; top: 10px; right: 10px; width: auto; }
+  }
+  @media (max-width: 520px) {
+    main, .topbar-inner { padding-left: 16px; padding-right: 16px; }
+    .page-head .btn { width: 100%; }
+    .stat-value { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ sign-in ============ -->
+<section class="gate" id="gate" hidden>
+  <form class="gate-card" id="gate-form" autocomplete="off">
+    <div class="brand">
+      <div class="brand-mark">Z</div>
+      <div><div class="brand-name">ZEUS</div><div class="brand-sub">Lisans yönetimi</div></div>
+    </div>
+    <h1>Yönetici girişi</h1>
+    <p>Devam etmek için kurulumda oluşturulan yönetici anahtarını girin.</p>
+    <label class="field" for="token">Yönetici anahtarı</label>
+    <input class="input mono" id="token" type="password" placeholder="••••••••••••••••" autofocus>
+    <div class="error-text" id="gate-error"></div>
+    <button class="btn btn-primary btn-block" id="gate-submit" type="submit">Giriş yap</button>
+  </form>
+</section>
+
+<!-- ============ dashboard ============ -->
+<div id="app" hidden>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">Z</div>
+        <div><div class="brand-name">ZEUS</div><div class="brand-sub">Lisans yönetimi</div></div>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="btn btn-ghost btn-sm" id="refresh" title="Listeyi yenile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>Yenile</button>
+        <button class="btn btn-ghost btn-sm" id="logout">Çıkış yap</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="page-head">
+      <div>
+        <h1>Aktivasyon kodları</h1>
+        <p>Arkadaşlarınıza vereceğiniz kodları buradan oluşturun. Bir kod ilk kullanıldığı bilgisayara ve seçilen kullanıcı adına bağlanır.</p>
+      </div>
+      <button class="btn btn-primary" id="new-code"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Yeni kod oluştur</button>
+    </div>
+
+    <div class="stats" id="stats"></div>
+
+    <div class="panel">
+      <div class="toolbar">
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input class="input" id="search" placeholder="Kod, kullanıcı adı veya not ara">
+        </div>
+        <div class="toolbar-note" id="count-note"></div>
+      </div>
+      <table>
+        <thead><tr><th>Kod</th><th>Durum</th><th>Kullanıcı</th><th>Not</th><th>Son giriş</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+      <div class="empty" id="empty" hidden></div>
+    </div>
+
+    <div class="legend">
+      <div class="legend-item"><span class="badge free"><span class="dot"></span>Kullanılmadı</span><h4>Henüz verilmeye hazır</h4><p>Kod bir arkadaşınıza verilebilir. İlk etkinleştirmede o bilgisayara ve seçilen kullanıcı adına bağlanır.</p></div>
+      <div class="legend-item"><span class="badge active"><span class="dot"></span>Etkin</span><h4>Kullanımda</h4><p>Kişi kullanıcı adıyla yalnızca kayıtlı bilgisayarından giriş yapabilir. Başka bilgisayarlar reddedilir.</p></div>
+      <div class="legend-item"><span class="badge revoked"><span class="dot"></span>Durduruldu</span><h4>Erişim kapalı</h4><p>Kişi Zeus'a giriş yapamaz. Erişimi istediğiniz zaman yeniden açabilirsiniz.</p></div>
+    </div>
+  </main>
+</div>
+
+<div class="toasts" id="toasts"></div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const icons = {
+    copy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>',
+    check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>',
+    more: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>',
+    pc: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>',
+    pause: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg>',
+    play: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></svg>',
+    edit: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg>',
+    trash: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>',
+    key: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/></svg>',
+    info: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>',
+    x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  };
+  const STATES = {
+    all: { label: "Toplam kod", color: "var(--muted)" },
+    free: { label: "Kullanılmadı", color: "var(--gold)" },
+    active: { label: "Etkin", color: "var(--green)" },
+    revoked: { label: "Durduruldu", color: "var(--red)" },
+  };
+  let token = "", codes = [], filter = "all", query = "";
+  try { token = localStorage.getItem("zeus-admin") || ""; } catch {}
+
+  const esc = t => String(t ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" })[c]);
+  const state = c => c.revoked ? "revoked" : c.machine ? "active" : "free";
+  function ago(text) {
+    if (!text) return "";
+    const s = (Date.now() - new Date(text)) / 1000;
+    if (s < 60) return "az önce";
+    if (s < 3600) return Math.floor(s / 60) + " dakika önce";
+    if (s < 86400) return Math.floor(s / 3600) + " saat önce";
+    if (s < 86400 * 30) return Math.floor(s / 86400) + " gün önce";
+    return new Date(text).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" });
+  }
+  const fullDate = text => text ? new Date(text).toLocaleString("tr-TR", { day: "numeric", month: "long", year: "numeric", hour: "2-digit", minute: "2-digit" }) : "";
+
+  async function call(path, body) {
+    const r = await fetch(path, { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + token }, body: JSON.stringify(body || {}) });
+    const data = await r.json().catch(() => ({ ok: false, error: "server_error" }));
+    if (!data.ok) {
+      const e = new Error({ unauthorized: "Yönetici anahtarı geçersiz.", invalid_code: "Kod bulunamadı; liste güncel olmayabilir." }[data.error] || "İşlem tamamlanamadı. Lütfen yeniden deneyin.");
+      e.code = data.error; throw e;
+    }
+    return data;
+  }
+
+  function toast(text, bad) {
+    const el = document.createElement("div");
+    el.className = "toast" + (bad ? " bad" : "");
+    el.innerHTML = (bad ? icons.x : icons.check) + "<span>" + esc(text) + "</span>";
+    $("toasts").appendChild(el);
+    setTimeout(() => el.remove(), 2600);
+  }
+  async function copy(text, label) {
+    try { await navigator.clipboard.writeText(text); toast(label || "Kopyalandı"); }
+    catch { toast("Kopyalanamadı; metni elle seçip kopyalayın.", true); }
+  }
+
+  // ---------------- sign-in ----------------
+  function showGate(message) {
+    $("app").hidden = true; $("gate").hidden = false;
+    $("gate-error").textContent = message || "";
+    $("token").value = ""; setTimeout(() => $("token").focus(), 0);
+  }
+  $("gate-form").addEventListener("submit", async e => {
+    e.preventDefault();
+    token = $("token").value.trim();
+    if (!token) { $("gate-error").textContent = "Lütfen yönetici anahtarını girin."; return; }
+    $("gate-submit").disabled = true; $("gate-error").textContent = "";
+    try { await load(); try { localStorage.setItem("zeus-admin", token); } catch {} }
+    catch (err) { showGate(err.message); }
+    finally { $("gate-submit").disabled = false; }
+  });
+  $("logout").onclick = () => { try { localStorage.removeItem("zeus-admin"); } catch {} token = ""; showGate(); };
+
+  // ---------------- list ----------------
+  async function load() {
+    const data = await call("/api/admin/list");
+    codes = data.codes;
+    $("gate").hidden = true; $("app").hidden = false;
+    render();
+  }
+  $("refresh").onclick = async () => { try { await load(); toast("Liste güncellendi"); } catch (e) { toast(e.message, true); } };
+  $("search").addEventListener("input", e => { query = e.target.value.trim().toLowerCase(); render(); });
+
+  function render() {
+    const counts = { all: codes.length, free: 0, active: 0, revoked: 0 };
+    codes.forEach(c => counts[state(c)]++);
+    $("stats").innerHTML = Object.entries(STATES).map(([key, s]) =>
+      `<button class="stat${filter === key ? " selected" : ""}" data-filter="${key}">
+        <div class="stat-label"><span class="dot" style="background:${s.color}"></span>${s.label}</div>
+        <div class="stat-value">${counts[key]}</div></button>`).join("");
+    $("stats").querySelectorAll(".stat").forEach(b => b.onclick = () => { filter = b.dataset.filter === filter ? "all" : b.dataset.filter; render(); });
+
+    const shown = codes.filter(c => (filter === "all" || state(c) === filter) &&
+      (!query || [c.code, c.username, c.note].some(v => (v || "").toLowerCase().includes(query))));
+    $("count-note").textContent = shown.length === codes.length ? `${codes.length} kod` : `${codes.length} koddan ${shown.length} tanesi gösteriliyor`;
+
+    const empty = $("empty");
+    if (!shown.length) {
+      $("rows").innerHTML = "";
+      empty.hidden = false;
+      empty.innerHTML = codes.length
+        ? `<div class="empty-icon">${icons.info}</div><h3>Eşleşen kod yok</h3><div>Aramayı veya seçili filtreyi değiştirin.</div>`
+        : `<div class="empty-icon">${icons.key}</div><h3>Henüz kod oluşturulmadı</h3><div>İlk aktivasyon kodunuzu oluşturup bir arkadaşınıza gönderin.</div>
+           <div style="margin-top:18px"><button class="btn btn-primary" onclick="document.getElementById('new-code').click()">Yeni kod oluştur</button></div>`;
+      return;
+    }
+    empty.hidden = true;
+    $("rows").innerHTML = shown.map(c => {
+      const st = state(c);
+      const badge = { free: '<span class="badge free"><span class="dot"></span>Kullanılmadı</span>',
+        active: '<span class="badge active"><span class="dot"></span>Etkin</span>',
+        revoked: '<span class="badge revoked"><span class="dot"></span>Durduruldu</span>' }[st];
+      const user = c.username
+        ? `<div class="user">${esc(c.username)}</div><div class="sub">Etkinleştirildi: ${esc(ago(c.activatedAt))}</div>`
+        : `<span class="faint">Henüz kullanılmadı</span>`;
+      const seen = c.lastLoginAt ? `<span title="${esc(fullDate(c.lastLoginAt))}">${esc(ago(c.lastLoginAt))}</span>` : '<span class="faint">—</span>';
+      return `<tr>
+        <td data-label="Kod"><div class="code-cell"><span class="code-text mono">${esc(c.code)}</span>
+          <button class="icon-btn" title="Kodu kopyala" data-copy="${esc(c.code)}">${icons.copy}</button></div>
+          <div class="sub">Oluşturuldu: ${esc(ago(c.createdAt))}</div></td>
+        <td data-label="Durum">${badge}</td>
+        <td data-label="Kullanıcı">${user}</td>
+        <td data-label="Not">${c.note ? esc(c.note) : '<span class="faint">—</span>'}</td>
+        <td data-label="Son giriş">${seen}</td>
+        <td class="actions-cell"><div class="row-actions"><button class="icon-btn" title="İşlemler" data-menu="${esc(c.code)}">${icons.more}</button></div></td>
+      </tr>`;
+    }).join("");
+    $("rows").querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copy(b.dataset.copy, "Kod kopyalandı"));
+    $("rows").querySelectorAll("[data-menu]").forEach(b => b.onclick = e => { e.stopPropagation(); openMenu(b, codes.find(c => c.code === b.dataset.menu)); });
+  }
+
+  // ---------------- row menu ----------------
+  let menu = null;
+  function closeMenu() { if (menu) { menu.remove(); menu = null; } }
+  document.addEventListener("click", closeMenu);
+  window.addEventListener("resize", closeMenu);
+  document.addEventListener("scroll", closeMenu, true);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") { closeMenu(); closeDialog(); } });
+
+  function openMenu(anchor, c) {
+    closeMenu();
+    const items = [];
+    items.push({ icon: icons.copy, title: "Kodu kopyala", desc: "Arkadaşınıza göndermek için", run: () => copy(c.code, "Kod kopyalandı") });
+    items.push({ icon: icons.edit, title: "Notu düzenle", desc: "Kodun kime ait olduğunu yazın", run: () => editNote(c) });
+    if (c.machine) items.push({ icon: icons.pc, title: "Bilgisayar eşleşmesini kaldır", desc: "Kişi yeni bir bilgisayara geçtiyse", run: () => resetPc(c) });
+    items.push("hr");
+    if (c.revoked) items.push({ icon: icons.play, title: "Erişimi yeniden aç", desc: "Kişi yeniden giriş yapabilir", run: () => setAccess(c, true) });
+    else items.push({ icon: icons.pause, title: "Erişimi durdur", desc: "Kişi giriş yapamaz; geri alınabilir", run: () => setAccess(c, false), danger: true });
+    items.push({ icon: icons.trash, title: "Kodu sil", desc: "Kalıcıdır, geri alınamaz", run: () => removeCode(c), danger: true });
+    menu = document.createElement("div");
+    menu.className = "menu";
+    menu.innerHTML = items.map((it, i) => it === "hr" ? "<hr>" :
+      `<button data-i="${i}" class="${it.danger ? "danger" : ""}">${it.icon}<span><div class="m-title">${it.title}</div><div class="m-desc">${it.desc}</div></span></button>`).join("");
+    menu.addEventListener("click", e => e.stopPropagation());
+    menu.querySelectorAll("button").forEach(b => b.onclick = () => { closeMenu(); items[b.dataset.i].run(); });
+    document.body.appendChild(menu);
+    const r = anchor.getBoundingClientRect(), m = menu.getBoundingClientRect();
+    let top = r.bottom + 6, left = r.right - m.width;
+    if (top + m.height > innerHeight - 8) top = r.top - m.height - 6;
+    menu.style.top = Math.max(8, top) + "px"; menu.style.left = Math.max(8, left) + "px";
+  }
+
+  // ---------------- dialogs ----------------
+  let dialog = null;
+  function closeDialog() { if (dialog) { dialog.remove(); dialog = null; } }
+  function openDialog(html) {
+    closeDialog();
+    dialog = document.createElement("div");
+    dialog.className = "backdrop";
+    dialog.innerHTML = `<div class="dialog" role="dialog" aria-modal="true">${html}</div>`;
+    dialog.addEventListener("mousedown", e => { if (e.target === dialog) closeDialog(); });
+    document.body.appendChild(dialog);
+    dialog.querySelectorAll("[data-close]").forEach(b => b.onclick = closeDialog);
+    return dialog;
+  }
+  function confirmDialog({ title, text, callout, warn, confirm, danger, action, done }) {
+    const d = openDialog(`<h2>${title}</h2><p>${text}</p>
+      ${callout ? `<div class="callout${warn ? " warn" : ""}">${icons.info}<div>${callout}</div></div>` : ""}
+      <div class="dialog-actions"><button class="btn btn-ghost" data-close>Vazgeç</button>
+      <button class="btn ${danger ? "btn-danger" : "btn-primary"}" id="d-ok">${confirm}</button></div>`);
+    const ok = d.querySelector("#d-ok"); ok.focus();
+    ok.onclick = async () => {
+      ok.disabled = true;
+      try { await action(); closeDialog(); toast(done); await load(); }
+      catch (e) { ok.disabled = false; toast(e.message, true); }
+    };
+  }
+
+  $("new-code").onclick = () => {
+    const d = openDialog(`<h2>Yeni aktivasyon kodu</h2>
+      <p>Her kod tek bir kişi ve tek bir bilgisayar içindir.</p>
+      <div class="form-row"><label class="field">Kaç kod oluşturulsun?</label>
+        <div class="stepper"><button type="button" id="d-minus" aria-label="Azalt">−</button><input id="d-count" value="1" inputmode="numeric"><button type="button" id="d-plus" aria-label="Artır">+</button></div></div>
+      <div class="form-row"><label class="field" for="d-note">Not <span class="faint">(isteğe bağlı)</span></label>
+        <input class="input" id="d-note" maxlength="60" placeholder="Örn. Ahmet için">
+        <div class="hint">Kodun kime verildiğini hatırlamanız için yalnızca bu panelde görünür.</div></div>
+      <div class="dialog-actions"><button class="btn btn-ghost" data-close>Vazgeç</button><button class="btn btn-primary" id="d-create">Oluştur</button></div>`);
+    const count = d.querySelector("#d-count");
+    const clamp = v => Math.min(50, Math.max(1, parseInt(v, 10) || 1));
+    d.querySelector("#d-minus").onclick = () => count.value = clamp(+count.value - 1);
+    d.querySelector("#d-plus").onclick = () => count.value = clamp(+count.value + 1);
+    count.onblur = () => count.value = clamp(count.value);
+    d.querySelector("#d-note").focus();
+    const create = d.querySelector("#d-create");
+    d.querySelector("#d-note").addEventListener("keydown", e => { if (e.key === "Enter") create.click(); });
+    create.onclick = async () => {
+      create.disabled = true;
+      try {
+        const data = await call("/api/admin/create", { count: clamp(count.value), note: d.querySelector("#d-note").value.trim() });
+        showCreated(data.codes); load();
+      } catch (e) { create.disabled = false; toast(e.message, true); }
+    };
+  };
+
+  function showCreated(list) {
+    const d = openDialog(`<div class="success-head"><div class="success-icon">${icons.check}</div>
+        <div><h2 style="margin:0">${list.length === 1 ? "Kod oluşturuldu" : list.length + " kod oluşturuldu"}</h2>
+        <div class="sub">Kodu kopyalayıp arkadaşınıza gönderin.</div></div></div>
+      <div class="codes-out">${list.map(c => `<div class="code-line"><span class="mono">${c}</span>
+        <button class="btn btn-ghost btn-sm" data-copy="${c}">${icons.copy}Kopyala</button></div>`).join("")}</div>
+      <div class="callout">${icons.info}<div>Arkadaşınız Zeus'u ilk açtığında bu kodu girecek ve bir kullanıcı adı seçecek. Sonraki girişlerde yalnızca kullanıcı adı istenir.</div></div>
+      <div class="dialog-actions">${list.length > 1 ? `<button class="btn btn-ghost" id="d-all">${icons.copy}Tümünü kopyala</button>` : ""}
+        <button class="btn btn-primary" data-close>Tamam</button></div>`);
+    d.querySelectorAll("[data-copy]").forEach(b => b.onclick = () => copy(b.dataset.copy, "Kod kopyalandı"));
+    const all = d.querySelector("#d-all"); if (all) all.onclick = () => copy(list.join("\n"), "Tüm kodlar kopyalandı");
+  }
+
+  function editNote(c) {
+    const d = openDialog(`<h2>Notu düzenle</h2><p><span class="mono">${esc(c.code)}</span></p>
+      <label class="field" for="d-note">Not</label><input class="input" id="d-note" maxlength="60" value="${esc(c.note)}" placeholder="Örn. Ahmet için">
+      <div class="dialog-actions"><button class="btn btn-ghost" data-close>Vazgeç</button><button class="btn btn-primary" id="d-save">Kaydet</button></div>`);
+    const input = d.querySelector("#d-note"), save = d.querySelector("#d-save");
+    input.focus(); input.select();
+    input.addEventListener("keydown", e => { if (e.key === "Enter") save.click(); });
+    save.onclick = async () => {
+      save.disabled = true;
+      try { await call("/api/admin/note", { code: c.code, note: input.value.trim() }); closeDialog(); toast("Not kaydedildi"); load(); }
+      catch (e) { save.disabled = false; toast(e.message, true); }
+    };
+  }
+
+  function resetPc(c) {
+    confirmDialog({
+      title: "Bilgisayar eşleşmesi kaldırılsın mı?",
+      text: `<b>${esc(c.username)}</b> kullanıcısının kayıtlı bilgisayarı ve kullanıcı adı koddan kaldırılır.`,
+      callout: "Kişi Zeus'u yeni bilgisayarında açıp aynı kodu yeniden girmelidir. İsterse aynı kullanıcı adını tekrar seçebilir.",
+      confirm: "Eşleşmeyi kaldır", done: "Eşleşme kaldırıldı; kod yeniden kullanılabilir",
+      action: () => call("/api/admin/reset", { code: c.code }),
+    });
+  }
+  function setAccess(c, open) {
+    const who = c.username ? `<b>${esc(c.username)}</b>` : "Bu kodu kullanan kişi";
+    confirmDialog(open ? {
+      title: "Erişim yeniden açılsın mı?", text: `${who} yeniden Zeus'a giriş yapabilir.`,
+      confirm: "Erişimi aç", done: "Erişim açıldı", action: () => call("/api/admin/restore", { code: c.code }),
+    } : {
+      title: "Erişim durdurulsun mu?", text: `${who} Zeus'a giriş yapamaz. Açık olan oturum, Zeus kapatılana kadar çalışmaya devam eder.`,
+      callout: "Bu işlem geri alınabilir; erişimi istediğiniz zaman yeniden açabilirsiniz.",
+      confirm: "Erişimi durdur", danger: true, done: "Erişim durduruldu", action: () => call("/api/admin/revoke", { code: c.code }),
+    });
+  }
+  function removeCode(c) {
+    confirmDialog({
+      title: "Kod silinsin mi?",
+      text: `<span class="mono">${esc(c.code)}</span> kalıcı olarak silinir.`,
+      callout: c.username ? `<b>${esc(c.username)}</b> bir daha giriş yapamaz ve bu işlem geri alınamaz. Geçici olarak engellemek için "Erişimi durdur" seçeneğini kullanın.` : "Bu işlem geri alınamaz.",
+      warn: true, confirm: "Kalıcı olarak sil", danger: true, done: "Kod silindi",
+      action: () => call("/api/admin/delete", { code: c.code }),
+    });
+  }
+
+  // ---------------- start ----------------
+  if (token) load().catch(e => showGate(e.code === "unauthorized" ? "Kayıtlı anahtar artık geçerli değil. Lütfen yeniden girin." : e.message));
+  else showGate();
+})();
+</script>
+</body>
+</html>

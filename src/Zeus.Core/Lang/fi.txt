@@ -1,0 +1,339 @@
+1|Välityspalvelin on jo käynnissä.
+2|Palvelimen IPv4-osoitetta ei löytynyt.
+3|Kohdepalvelin osoittaa paikallisen välityspalvelimen porttiin.
+4|Odotetaan asiakasohjelmaa
+5|Palvelimen hakuvastaus aiheuttaa paikallisen yhteyssilmukan.
+6|Yhdistetään palvelimeen
+7|Yhteysjono on täynnä; asiakasohjelman on muodostettava yhteys uudelleen.
+8|Etäpalvelin sulki yhteyden.
+9|Palvelimen uudelleenohjaus aiheuttaa yhteyssilmukan.
+10|`2Käyttöoikeus hyväksyttiin automaattisesti. `o
+11|`4Palvelin on täynnä. `oZeus yrittää uudelleen `w({0}/{1})`o...
+12|`4Palvelin on edelleen täynnä. `oYhteysyritykset lopetettiin; yrittäkää kirjautua uudelleen myöhemmin.
+13|Pudotettu: {0} {1}
+14|`2Yhteys välityspalvelimeen muodostettu onnistuneesti! `wZeus Proxy v{0} `oon aktiivinen ja toiminnassa.
+15|`oKomennot ja tiedot: `w/proxy`o, ominaisuusasetukset: `w/options `o.
+16|Palvelimen vaihto aikakatkaistiin; paikallinen yhteys valmisteltiin uudelleen.
+17|Palvelimeen ei saatu yhteyttä 10 sekunnissa. Tarkistakaa osoite, portti ja ENet-tila.
+18|`9Käyttö: `w{0}{1} `o- {2}
+19|`9Esimerkki:
+20|`w/me-tila: `2PÄÄLLÄ `o- Viestinne lähetetään /me-komennolla. Poistakaa käytöstä kirjoittamalla uudelleen `w/me `o.
+21|`w/me-tila: `4POIS
+22|Ruletti: {0} pyöräytti luvun {1}
+23|Näyttää välityspalvelimen tiedot ja komentoluettelon
+24|Näyttää Zeus Proxy -uutiset ja päivitykset
+25|Avaa ominaisuusasetusten paneelin
+26|Ottaa Reme-tilan käyttöön tai poistaa sen käytöstä
+27|Ottaa QQ-tilan käyttöön tai poistaa sen käytöstä
+28|Ottaa Ping-näytön käyttöön tai poistaa sen käytöstä
+29|Ottaa Anti Gravity -ominaisuuden käyttöön tai poistaa sen käytöstä
+30|Ottaa käyttöön tai poistaa käytöstä teleportoinnin valittuun ruutuun näppäimillä Shift + vasen klikkaus. /pathfinding map avaa kartan, /pathfinding X Y valitsee kohderuudun.
+31|(Ban-riski)
+32|Pudottaa kaikki World Lock, Diamond Lock ja Blue Gem Lock -esineet inventaariosta
+33|Pudottaa määritetyn määrän World Lock -esineitä; vaihtaa tarvittaessa Diamond Lock -esineitä
+34|Pudottaa määritetyn arvon Diamond Lock -esineinä: jokainen 100 DL pudotetaan Blue Gem Lock -esineenä (/dd 250 = 2 BGL + 50 DL); vaihtaa BGL, jos DL ei riitä
+35|Ottaa automaattisen käyttöoikeuden käyttöön tai poistaa sen käytöstä: lukkojen käyttöoikeustarjoukset hyväksytään automaattisesti
+36|Värittää ovet: kuljettavat ovet näkyvät vihreinä ja muut punaisina
+37|Avaa Wrench-paneelin: valitsee toiminnon (Pull, Kick, Ban), joka suoritetaan pelaajaa vasemmalla tai oikealla painikkeella klikattaessa
+38|Tallentaa nykyiset asetukset pysyvästi
+39|Näyttää nykyiset World Lock, Diamond Lock ja Blue Gem Lock -saldot sekä niiden kokonaisarvon
+40|Esinehakupaneeli: luettelee esinettä myyvät vend-laitteet halvimmasta kalleimpaan, siirtyy valittuun maailmaan klikattaessa (valinnainen teleportointi vend-laitteelle)
+41|Luettelee maailman pelaajat ja heidän netID-tunnuksensa
+42|Suorittaa Pull-, Kick- tai Ban-toiminnon pelaajalle nimen osan perusteella
+43|Luettelee maassa olevat esineet ja niiden määrät
+44|Määrittää komennon mille tahansa näppäimistön näppäimelle tai hiiren painikkeelle (esim. Ctrl+Q = /topla, Mouse4 = /win1)
+45|Ottaa Fast Drop -ominaisuuden käyttöön tai poistaa sen käytöstä: pudottaa koko esinepinon avaamatta määräikkunaa
+46|Host-paneeli: kahden pelaajan sijainnit (/pos1, /pos2), maassa olevat panokset, kerätyt panokset ja maksu
+47|Tallentaa nykyisen ruutunne ensimmäisen tai toisen pelaajan sijainniksi
+48|Siirtyy molempien pelaajien sijainteihin, kerää panokset ja palaa lähtöpaikkaan
+49|Siirtyy voittajan sijaintiin ja pudottaa maksun vähennettyään veron kerätyistä panoksista
+50|Määrittää Host-veron (oletus 10%; muutettavissa myös Host-paneelista)
+51|Lokipaneeli: kaikkien pelaajien drop/collect-lokit (/droplog) ja viimeisimmät spin-tulokset (/spinlog)
+52|Maailman tiedot: koko, lukko, lukon omistaja ja käyttöoikeustila
+53|Laskee kasinon maksun (oletusvero 10%; /game 2dl, /game 1bgl 5)
+54|Laskin (/calc 37*95)
+55|Siirtyy määritettyyn maailmaan
+56|Palaa edelliseen maailmaan
+57|Poistuu nykyisestä maailmasta ja liittyy siihen uudelleen
+58|Poistuu nykyisestä maailmasta ja palaa maailmanvalintanäyttöön
+59|Yhteyden tila, hahmon sijainti ja suosikkimaailmat
+60|Tila
+61|Näyttää Reme-arvon ruletin tuloksissa.
+62|Näyttää QQ-arvon ruletin tuloksissa.
+63|Näyttö
+64|Näyttää viiveen käyttäjänimenne vieressä.
+65|Vähentää painovoiman vaikutusta.
+66|Ovi
+67|Näyttö
+68|Kuljettavat ovet näkyvät vihreinä ja muut punaisina.
+69|Teleportoi valittuun ruutuun näppäimillä Shift + vasen klikkaus.
+70|Suorittaa valitun toiminnon pelaajaa klikattaessa. Asetukset avataan komennolla /wrench.
+71|Auto
+72|Käyttöoikeus
+73|Hyväksyy käyttöoikeuden automaattisesti, kun Teille myönnetään oikeus lukkoon.
+74|Viimeisin
+75|Luku
+76|Näyttää pelaajan viimeisimmän rulettiluvun hänen nimensä oikealla puolella.
+77|Pudottaa koko esinepinon avaamatta määräikkunaa.
+78|(Käyttäkää varoen)
+79|Wrench-tila
+80|Päällä
+81|Pois
+82|Vasen klikkaus
+83|Oikea klikkaus
+84|Uutuudet
+85|Komennot
+86|Kaikki komennot ja niiden kuvaukset
+87|Ominaisuusasetukset
+88|Wrench-asetukset
+89|Tallentaa asetukset pysyvästi
+90|`wSaldo: `oEi lukkoja.
+91|`wSaldo: {0} `o- Yhteensä: `9{1} WL{2}
+92|`oSaldo ei ole vielä tiedossa. Yrittäkää uudelleen peliin kirjautumisen jälkeen.
+93|Automaattinen Pathfinding
+94|teleportointiin vend-laitteen eteen
+95|Viimeksi
+96|päivitetyt ensin
+97|Hinta:
+98|nouseva (halvimmat ensin)
+99|laskeva (kalleimmat ensin)
+100|`4Esinetietoja ei voitu lukea. `oGrowtopian items.dat-tiedostoa ei löytynyt.
+101|`4Vend-verkko ei ole käytettävissä. `oVarmistakaa, että olette kirjautuneet Zeusiin.
+102|`4Vend-verkkoon ei saatu yhteyttä. `oTarkistakaa internetyhteytenne ja yrittäkää uudelleen.
+103|`oOlette jo maailmassa `w{0}`o. Vend: `w{1}, {2}
+104|`4Vend-laitteelle ei päästä. `oVend-laitteen ympäristöön ei ole avointa reittiä.
+105|`oLiittykää maailmaan nähdäksenne pelaajaluettelon.
+106|`w{0} `o(Te) `7netID {1}
+107|`w{0} `7netID {1}
+108|{0} - {1} pelaajaa
+109|Maailmassa ei ole muita pelaajia.
+110|`4Useita vastaavia pelaajia löytyi: `w{0}`o. Kirjoittakaa pidempi osa pelaajan nimestä.
+111|`oLiittykää maailmaan nähdäksenne maassa olevat esineet.
+112|{0} - Maassa olevat esineet
+113|Tässä maailmassa ei ole esineitä maassa.
+114|{0} esinelajia, yhteensä {1} kappaletta
+115|- lukot maassa: {0}
+116|`oUuden pikanäppäimen lisääminen peruutettiin.
+117|`4Pos {0} ei ole määritetty tässä maailmassa. `oSiirtykää pelaajan sijaintiin ja kirjoittakaa `w/pos{1} `o.
+118|`4Sijainti tuntematon. `oLiittykää maailmaan, liikkukaa ja yrittäkää uudelleen.
+119|`wPos {0} tallennettu: `9{1}, {2}
+120|`7ei määritetty
+121|`w{0}, {1} `o- maassa:
+122|`7ei panoksia
+123|Määritä Pos 1 tähän
+124|Määritä Pos 2 tähän
+125|Kerää panokset
+126|Voittaja: Pos 1
+127|Voittaja: Pos 2
+128|Nollaa kerätyt panokset
+129|`4Sijainti tuntematon.
+130|`wHost: `oPanokset kerätty. Kerätty yhteensä: `9{0}
+131|`4Ei kerättyjä panoksia. `oKerätkää ensin panokset komennolla `w/topla `o.
+132|Host: Pos {0} voitti, maksu {1} (vero {2}%).
+133|`4Maksu epäonnistui. `oBlue Gem Lock tai Diamond Lock -esineitä ei ole riittävästi.
+134|`4Riittämätön saldo.
+135|`4Maksu epäonnistui. `oLukon vaihtaminen nostaisi World Lock -määrän yli 200:n; pudottakaa ensin osa.
+136|`oEi maksettavaa määrää.
+137|`2Pudotettu:
+138|`o({0} Diamond Lock -esinettä vaihdettu).
+139|Drop / Collect -lokit
+140|Ei vielä drop- tai collect-lokeja.
+141|Peli ei ilmoita, kuka pudotti esineen; merkinnällä "arvioitu" varustetut lokit näyttävät esineen putoamispaikkaa lähimpänä olleen pelaajan.
+142|Viimeisimmät spin-tulokset
+143|Ei vielä spin-lokeja.
+144|esine {0}
+145|Tuntematon pelaaja
+146|`oLiittykää maailmaan nähdäksenne sen tiedot.
+147|`w{0} `o- Omistaja: `w{1}`o - Käyttöoikeutenne: {2}
+148|`oLukitsematon maailma
+149|`wMaailma: `9{0} `o({1}x{2}) `o- Pelaajat: `w{3} `o- Lukko: {4}
+150|<panos> [vero %]
+151|Kasinon maksu: vero vähennetään kahden panoksen yhteissummasta (oletus 10%).
+152|5% vero
+153|`wPanos: `9{0} `o- Yhteensä: `w{1} `o- Vero ({2}%): `4{3} `o- Voittajalle: `2{4}
+154|`2{0} Diamond Lock -esinettä vaihdettiin {1} Blue Gem Lock -esineeseen.
+155|`wWrench-tila: `2PÄÄLLÄ `o- Vasen klikkaus: `w{0}`o, oikea klikkaus: `w{1}`o. Avatkaa asetukset komennolla `w/wrench`o.
+156|`wWrench-tila: `4POIS `o- Pelaajaa klikattaessa avautuu profiili-ikkuna.
+157|Reme: {0} - QQ: {1} - Ping: {2} - Anti Gravity: {3} - Pathfinding: {4} - Ovinäyttö: {5} - Wrench: {6} - Automaattinen käyttöoikeus: {7} - Fast Drop: {8}
+158|`wAnti Gravity on jo {0}`o.
+159|`wAnti Gravity: `2PÄÄLLÄ `o- Painovoimaa vähennettiin; ominaisuus aktivoituu automaattisesti jokaisessa maailmassa.
+160|Aktivoituu, kun liitytte maailmaan.
+161|`wAnti Gravity: `4POIS `o- Painovoima palautui normaaliksi.
+162|`wPathfinding on jo {0}`o.
+163|`wPathfinding: `2PÄÄLLÄ `o- Teleportoikaa valittuun ruutuun käyttämällä `wShift + vasen klikkaus `o. `4(Ban-riski)
+164|`wPathfinding: `4POIS `o- Klikkaukset toimivat normaalisti.
+165|<määrä>
+166|Pudottaa World Lock -esineitä (1-200); vaihtaa tarvittaessa Diamond Lock -esineitä.
+167|Pudottaa Diamond Lock -esineitä; jokainen 100 DL pudotetaan Blue Gem Lock -esineenä.
+168|Pudotettu:
+169|`4Pudottaminen epäonnistui. `oLiittykää ensin maailmaan.
+170|`oEdellinen pudotustoiminto ei ole vielä päättynyt.
+171|`oEi pudotettavia lukkoja.
+172|`2Pudotettu: {0}`o.
+173|`4Pudottaminen epäonnistui. `oLukon vaihtaminen nostaisi World Lock -määrän yli 200:n; pudottakaa ensin osa.
+174|`4Pudottaminen epäonnistui. `oBlue Gem Lock -esineen vaihtaminen nostaisi Diamond Lock -määrän yli 200:n; pudottakaa ensin osa.
+175|`2Pudotettu: {0} `o({1}{2} Diamond Lock -esinettä vaihdettu).
+176|`o({0} Blue Gem Lock -esinettä vaihdettu).
+177|`wOvinäyttö: `2PÄÄLLÄ `o- Ovet väritetään maailmaan liityttäessä.
+178|`wOvinäyttö: `4POIS
+179|`wOvinäyttö: `4POIS `o- Ovien alkuperäinen ulkoasu palautettiin.
+180|`wOvinäyttö: `2PÄÄLLÄ `o- Tässä maailmassa ei ole ovia.
+181|`wOvinäyttö: `2PÄÄLLÄ `o- Näytetään `2{0} kuljettavaa ovea `o(vihreä), `4{1} ovea, joista ei voi kulkea `o(punainen).
+182|`wTilin UID: `^{0}
+183|`o- `wSaldo: {0}
+184|`o- `wSaldo: `oEi lukkoja
+185|kohderuutua ei voitu määrittää
+186|`4Pathfinding epäonnistui: {0}.
+187|`2Pathfinding: {0} ruutua. {1}
+188|liittykää ensin maailmaan
+189|esinetietoja ei voitu lukea
+190|maailmankarttaa ei voitu lukea
+191|kohteeseen ei päästä
+192|`2Pathfinding: 0 ruutua. {0}
+193|Maailmassa on {0} muuta pelaajaa.
+194|`4Relog epäonnistui. `oLiittykää ensin maailmaan.
+195|`oRelog: poistutaan ja palataan maailmaan `w{0}`o...
+196|`4Asetuksia ei voitu tallentaa: `otallennussijaintia ei ole määritetty.
+197|`2Asetuksenne tallennettiin pysyvästi. `oZeus käyttää näitä asetuksia jokaisella käynnistyskerralla: {0}
+198|`4Asetuksia ei voitu tallentaa: `o
+199|`wUusi pikanäppäin: `oPainakaa haluamaanne näppäimistön näppäintä tai hiiren painiketta peli-ikkunassa (esim. `wCtrl+Q`o, `wMouse4`o). Peruuttakaa painamalla `wEsc`o.
+200|`wPikanäppäin poistettu: `9{0}
+201|`4Enintään 64 pikanäppäintä voidaan lisätä.
+202|`2Pikanäppäin tallennettu: `9{0} `o-> `w{1}
+203|`wHost: `oKerätyt panokset nollattiin.
+204|`2Asetukset tallennettu. `o
+205|`2Asetukset otettu käyttöön. `o
+206|`2PÄÄLLÄ`o
+207|`4POIS`o
+208|`wYhteys: `2{0} `o- Maailma: `w{1} `o- Pelaaja: `w{2} `o- Ping: `{3}{4} ms
+209|`wPing-näyttö: `2PÄÄLLÄ `o- Viiveenne näkyy nimenne vasemmalla puolella (Growtopian asteikko): `2vihreä `oalle 200 ms, `9keltainen `o200-299 ms, `8oranssi `o300-399 ms, `4punainen `o400 ms tai enemmän.
+210|`wPing-näyttö: `4POIS `o- Nimenne alkuperäinen ulkoasu palautettiin.
+211|`oSijainti ei ole vielä tiedossa. Se näytetään, kun liitytte maailmaan ja liikutte.
+212|`wHahmon sijainti (ruutu): `o{0}
+213|`oSuosikkimaailmojenne luettelo on vielä tyhjä. Voitte lisätä maailmoja työpöytäpaneelin `wAsetukset `o-osiosta.
+214|`wSuosikkimaailmat ({0}): `o
+215|`4Ei edellistä maailmaa, johon palata. `oKomento `w/back `oon käytettävissä maailman vaihtamisen jälkeen.
+216|Ottaa teleportoinnin käyttöön tai poistaa sen käytöstä, avaa kartan tai valitsee kohderuudun.
+217|päälle/pois
+218|ovet
+219|`wFast Drop: `2PÄÄLLÄ `o- Koko esinepino pudotetaan avaamatta määräikkunaa.
+220|`wFast Drop: `4POIS
+221|`wHost-vero: `9{0}%
+222|Voittajan maksusta vähennettävän Host-veron prosenttiosuus.
+223|maailma
+224|<lauseke>
+225|Laskin: + - * / % ja sulkeet.
+226|poistu
+227|`4Poistuminen epäonnistui. `oEtte ole maailmassa.
+228|`oPoistutaan {0}...
+229|`4dialogtest.txt-tiedostoa ei löytynyt.
+230|`wAutomaattinen käyttöoikeus: `2PÄÄLLÄ `o- Käyttöoikeus hyväksytään automaattisesti, kun Teille myönnetään oikeus lukkoon.
+231|`wAutomaattinen käyttöoikeus: `4POIS `o- Käyttöoikeustarjoukset hyväksytään manuaalisesti.
+232|`4Ei palvelinyhteyttä. `oKirjautukaa ensin peliin.
+233|`oPalvelin ei vastannut /mods-pyyntöön.
+234|`wReme-tila: `2PÄÄLLÄ `o- Reme-arvo lisätään ruletin tulosten viereen (esimerkki: 23 -> Reme 5).
+235|`wReme-tila: `4POIS `o- Reme-arvoa ei lisätä ruletin tuloksiin.
+236|`wQQ-tila: `2PÄÄLLÄ `o- QQ-arvo lisätään ruletin tulosten viereen (esimerkki: 23 -> QQ 3).
+237|`wQQ-tila: `4POIS `o- QQ-arvoa ei lisätä ruletin tuloksiin.
+238|<maailma>
+239|Siirtyy määritettyyn maailmaan.
+240|`4Tuntematon Zeus-komento. `oNähkää kaikki komennot kirjoittamalla `w/proxy `o.
+241|`4Virheellinen maailman nimi. `oMaailman nimen on koostuttava 1-24 kirjaimesta tai numerosta.
+242|`4Ei palvelinyhteyttä. `oKirjautukaa ensin peliin ja liittykää maailmaan.
+243|`oMaailmanvaihtoa pyydetty: `w{0}`o. Odotetaan palvelimen vastausta...
+244|`oLiittykää maailmaan avataksenne kartan.
+245|`oValitkaa tämän istunnon kohde komennolla `w/pathfinding X Y `o.
+246|Pelaaja liittyi:
+247|Pelaaja poistui:
+248|Kerätty: {0} {1}
+249|Palattu maailmanvalintanäyttöön.
+250|Host-paneeli: kahden pelaajan sijainnit, maassa olevat panokset, /topla ja verollinen maksu komennoilla /win1 /win2.
+251|Kaikkien pelaajien drop/collect-lokit ja viimeisimmät spin-tulokset (/droplog, /spinlog).
+252|Komentoja voidaan määrittää kaikille näppäimistön näppäimille ja hiiren painikkeille.
+253|Maassa olevien esineiden luettelo ja pudottaminen avaamatta määräikkunaa.
+254|Pull, Kick ja Ban pelaajan nimen osan perusteella.
+255|Nykyinen saldo: World Lock, Diamond Lock, Blue Gem Lock ja kokonaisarvo.
+256|Esinehaku (harvinaisuustiedoilla), pelaajaluettelo ja maailman tiedot.
+257|Kasinon maksun laskenta, laskin ja maailmasta poistuminen.
+258|Suorittaa pelaajalle välittömästi Pull-, Kick- tai Ban-toiminnon vasemmalla tai oikealla klikkauksella.
+259|Zeus Proxy -uutiset näytetään tässä paneelissa jokaisella käynnistyskerralla.
+260|Konsoli
+261|Reaaliaikaiset tapahtumat: keskustelu, ruletin tulokset, liittyvät ja poistuvat pelaajat.
+262|World Lock, Diamond Lock ja Blue Gem Lock -esineet pudotetaan välittömästi.
+263|Kuljettavat ovet näkyvät vihreinä ja muut punaisina.
+264|Teleportointi valittuun ruutuun näppäimillä Shift + vasen klikkaus.
+265|Paikallinen asiakasohjelma yhdistetty.
+266|Pelin asiakasohjelma yhdistettiin välityspalvelimeen.
+267|Yhteys etäpalvelimeen muodostettu.
+268|Yhdistetty Growtopian palvelimeen.
+269|Palvelinyhteys suljettiin; peli muodostaa yhteyden uudelleen.
+270|Asiakasohjelman yhteys katkaistu.
+271|Pelin asiakasohjelma sulki yhteyden.
+272|Yhteys välityspalvelimeen muodostettu onnistuneesti
+273|Growtopiaan kirjautuminen onnistui. Mukavia pelihetkiä!
+274|Kartta ladattu:
+275|Liitytty maailmaan:
+276|esine
+277|Zeus Proxy on pelin asiakasohjelman ja palvelimen välillä toimiva apuohjelma. Se näyttää ruletin tulokset välittömästi, mahdollistaa kameran rajattoman loitontamisen ja tarjoaa alla luetellut komennot.
+278|Paneelit
+279|Ominaisuudet
+280|Tiedot ja työkalut
+281|Maailma
+282|Asetuspaneeli
+283|Uutiset
+284|Sulje
+285|Zeus-asetukset
+286|Wrench-asetukset
+287|Kiitos, että käytätte Zeus Proxy -ohjelmaa!
+288|`o(viimeksi tunnettu)
+289|Vend-haku
+290|Kirjoittakaa etsittävän esineen nimi tai ID
+291|Haku :
+292|Hae
+293|Luettelee Zeus-käyttäjien vierailemien maailmojen vend-laitteet; näyttää viimeisten 14 päivän tiedot.
+294|Esinettä ei löytynyt:
+295|Esineet
+296|mikään vend ei myy esinettä
+297|{0} vend-laitetta
+298|Tätä esinettä myyviä vend-laitteita ei ole vielä rekisteröity. Luettelo kasvaa Zeus-käyttäjien tutkiessa maailmoja.
+299|Sivu
+300|< Edellinen
+301|Seuraava >
+302|Te
+303|Pikanäppäimet
+304|Määritetty komento suoritetaan, kun näppäimistön tai hiiren pikanäppäintä painetaan peli-ikkunan ollessa aktiivinen.
+305|Ei vielä pikanäppäimiä.
+306|(toimii myös keskustelussa)
+307|Poista
+308|Lisää uusi pikanäppäin
+309|Yksittäiset kirjain- ja numeronäppäimet sekä välilyönti toimivat myös keskusteluun kirjoitettaessa; suosittelemme Ctrl- tai Alt-yhdistelmiä tai hiiren sivupainikkeita (Mouse4, Mouse5).
+310|Pikanäppäin
+311|Tämä näppäin suorittaa komennon myös keskusteluun kirjoitettaessa.
+312|Komento
+313|Esimerkki: /topla, /win1, /win2, /daw, /cd 10, /host, /scan
+314|Peruuta
+315|Tallenna
+316|Host-paneeli
+317|Panokset ovat yhtä suuret.
+318|Panokset eivät ole yhtä suuret: erotus {0}.
+319|Kerätyt panokset
+320|0 WL
+321|Maksu voittajalle
+322|Vero %
+323|Lokit
+324|Pelaajien lokit kaikista tämän istunnon aikana vierailluista maailmoista, uusimmat ensin.
+325|Drop / Collect
+326|keräsi
+327|pudotti
+328|`7(arvioitu)
+329|`2keräsi
+330|`4pudotti
+331|`2on
+332|`4ei ole
+333|{0} Blue Gem Lock ja
+334|maailmasta
+335|maailmasta `w{0}`o
+336|Kieli
+337|Kielen valinta
+338|Zeusin viestit, paneelit ja konsoli näytetään valitulla kielellä.
+339|Ota käyttöön
