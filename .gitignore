@@ -22,3 +22,9 @@ build/native/*
 build/native/Release/*
 !build/native/Release/zeus_native.dll
 third_party/enet/.git-upstream/
+# Ready-to-run single exe, so a new PC can use Zeus without building.
+!dist/
+dist/*
+!dist/Tek Exe/
+dist/Tek Exe/*
+!dist/Tek Exe/ZeusProxy.exe
